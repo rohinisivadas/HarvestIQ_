@@ -1,0 +1,20 @@
+# Raw data and datasets
+data/raw/
+*.csv
+*.zip
+*.parquet
+
+# Virtual environment
+venv/
+.venv/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# Python / OS defaults
+__pycache__/
+*.py[cod]
+.DS_Store
