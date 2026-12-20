@@ -1,8 +1,11 @@
 # Raw data and datasets
 data/raw/
+data/*.duckdb
+data/*.duckdb.wal
 *.csv
 *.zip
 *.parquet
+
 
 # Virtual environment
 venv/
