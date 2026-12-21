@@ -1,27 +1,33 @@
-# Raw data and datasets
+Raw data and client datasets
+
 data/raw/
-data/*.duckdb
+data/raw/.csv
+data/.duckdb
 data/*.duckdb.wal
 *.csv
 *.zip
 *.parquet
 
+Virtual environment
 
-# Virtual environment
 venv/
 .venv/
 
-# Logs
+Logs
+
 *.log
 
-# Environment variables
+Environment variables
+
 .env
 
-# Python / OS defaults
-__pycache__/
+Python / OS defaults
+
+pycache/
 *.py[cod]
 .DS_Store
 
-# Private mappings and pytest cache (added with units/farmer-code work)
+Private mappings and pytest cache
+
 data/private/
 .pytest_cache/

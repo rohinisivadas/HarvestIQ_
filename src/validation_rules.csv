@@ -1,0 +1,19 @@
+COLUMN_NAME,VALIDATION_RULE,SEVERITY,DESCRIPTION
+TXN_NO,not_empty,ERROR,Transaction number must not be empty
+TXN_DATE,valid_date,ERROR,Transaction date must be a valid date
+TYPE,not_empty,ERROR,Transaction type must not be empty
+PARTY_CODE,not_empty,WARNING,Party code should not be empty
+PARTY_NAME,not_empty,WARNING,Party name should not be empty
+MOBILE,valid_mobile_format,WARNING,Mobile number should follow an accepted format
+VILLAGE,not_empty,WARNING,Village should not be empty
+VARIETY,not_empty,WARNING,Tomato variety must not be empty
+GRADE,not_empty,WARNING,Grade should not be empty
+QTY,positive_numeric,ERROR,Quantity must be numeric and greater than zero
+UNIT,allowed_unit,ERROR,Unit must be a recognized unit
+RATE,non_negative_numeric,ERROR,Rate must be numeric and non-negative
+AMOUNT,non_negative_numeric,ERROR,Amount must be numeric and non-negative
+MARKET,not_empty,WARNING,Market should not be empty
+PAY_DATE,nullable_valid_date,WARNING,Payment date may be empty but must be valid when provided
+REMARKS,nullable_text,WARNING,Remarks may be empty
+REJECT_PCT,nullable_rejection_value,WARNING,Rejection value may be empty and requires flexible validation
+TRUCK_NO,nullable_text,WARNING,Truck number may be empty

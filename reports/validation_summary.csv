@@ -1,0 +1,13 @@
+file,severity,issue_count
+KFA_trades_2025_12.csv,WARNING,178
+KFA_trades_2026_01.csv,WARNING,186
+KFA_trades_2026_02.csv,WARNING,181
+KFA_trades_2026_03.csv,WARNING,181
+KFA_trades_2026_04.csv,WARNING,187
+KFA_trades_2026_05.csv,WARNING,218
+KFA_trades_2026_06.csv,WARNING,287
+KFA_trades_2026_07.csv,WARNING,286
+KFA_trades_2026_08.csv,WARNING,278
+KFA_trades_2026_09.csv,WARNING,275
+KFA_trades_2026_10.csv,WARNING,238
+KFA_trades_2026_11.csv,WARNING,233
