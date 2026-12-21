@@ -21,3 +21,7 @@ venv/
 __pycache__/
 *.py[cod]
 .DS_Store
+
+# Private mappings and pytest cache (added with units/farmer-code work)
+data/private/
+.pytest_cache/
