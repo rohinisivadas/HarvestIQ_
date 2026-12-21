@@ -23,7 +23,7 @@ Activate the environment:
 
 Install dependencies:
 
-    pip install -r requirements.txt
+    python -m pip install -r requirements.txt
 
 ## Python Version
 Python 3.11 or higher.
