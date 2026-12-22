@@ -33,3 +33,5 @@ data/private/
 .pytest_cache/
 data/*.duckdb
 data/*.duckdb.wal
+
+!docs/data/row_exclusion_register.csv
