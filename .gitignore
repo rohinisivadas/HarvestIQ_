@@ -31,3 +31,5 @@ Private mappings and pytest cache
 
 data/private/
 .pytest_cache/
+data/*.duckdb
+data/*.duckdb.wal
