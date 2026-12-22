@@ -1,0 +1,60 @@
+source_table,row_in_file,status,reason,duplicate_of
+raw_kfa_trades_2025_12,24,set aside,Identified test/non-business transaction; PARTY_NAME contains test indicator.,
+raw_kfa_trades_2025_12,209,set aside,Identified test/non-business transaction; PARTY_NAME contains test indicator.,
+raw_kfa_trades_2025_12,389,set aside,Exact duplicate; canonical row_in_file: 92,92
+raw_kfa_trades_2025_12,397,set aside,Exact duplicate; canonical row_in_file: 144,144
+raw_kfa_trades_2026_01,166,set aside,Exact duplicate; canonical row_in_file: 152,152
+raw_kfa_trades_2026_01,176,set aside,Exact duplicate; canonical row_in_file: 126,126
+raw_kfa_trades_2026_01,192,set aside,Identified test/non-business transaction; PARTY_NAME contains test indicator.,
+raw_kfa_trades_2026_01,358,set aside,Exact duplicate; canonical row_in_file: 342,342
+raw_kfa_trades_2026_01,362,set aside,Exact duplicate; canonical row_in_file: 218,218
+raw_kfa_trades_2026_01,372,set aside,Exact duplicate; canonical row_in_file: 230,230
+raw_kfa_trades_2026_02,219,set aside,Exact duplicate; canonical row_in_file: 136,136
+raw_kfa_trades_2026_02,257,set aside,Exact duplicate; canonical row_in_file: 109,109
+raw_kfa_trades_2026_02,333,set aside,Exact duplicate; canonical row_in_file: 201,201
+raw_kfa_trades_2026_02,336,set aside,Exact duplicate; canonical row_in_file: 177,177
+raw_kfa_trades_2026_02,345,set aside,Exact duplicate; canonical row_in_file: 34,34
+raw_kfa_trades_2026_02,354,set aside,Exact duplicate; canonical row_in_file: 236,236
+raw_kfa_trades_2026_03,151,set aside,Exact duplicate; canonical row_in_file: 37,37
+raw_kfa_trades_2026_03,227,set aside,Exact duplicate; canonical row_in_file: 11,11
+raw_kfa_trades_2026_03,272,set aside,Exact duplicate; canonical row_in_file: 169,169
+raw_kfa_trades_2026_03,323,set aside,Exact duplicate; canonical row_in_file: 183,183
+raw_kfa_trades_2026_03,357,set aside,Exact duplicate; canonical row_in_file: 222,222
+raw_kfa_trades_2026_03,367,set aside,Exact duplicate; canonical row_in_file: 241,241
+raw_kfa_trades_2026_04,211,set aside,Exact duplicate; canonical row_in_file: 188,188
+raw_kfa_trades_2026_04,215,set aside,Exact duplicate; canonical row_in_file: 122,122
+raw_kfa_trades_2026_04,253,set aside,Identified test/non-business transaction; PARTY_NAME contains test indicator.,
+raw_kfa_trades_2026_04,361,set aside,Exact duplicate; canonical row_in_file: 262,262
+raw_kfa_trades_2026_04,380,set aside,Exact duplicate; canonical row_in_file: 264,264
+raw_kfa_trades_2026_05,382,set aside,Exact duplicate; canonical row_in_file: 15,15
+raw_kfa_trades_2026_05,445,set aside,Exact duplicate; canonical row_in_file: 238,238
+raw_kfa_trades_2026_05,498,set aside,Exact duplicate; canonical row_in_file: 493,493
+raw_kfa_trades_2026_06,39,set aside,Identified test/non-business transaction; PARTY_NAME contains test indicator.,
+raw_kfa_trades_2026_06,278,set aside,Exact duplicate; canonical row_in_file: 51,51
+raw_kfa_trades_2026_06,361,set aside,Exact duplicate; canonical row_in_file: 213,213
+raw_kfa_trades_2026_06,398,set aside,Exact duplicate; canonical row_in_file: 298,298
+raw_kfa_trades_2026_07,430,set aside,Exact duplicate; canonical row_in_file: 266,266
+raw_kfa_trades_2026_07,444,set aside,Exact duplicate; canonical row_in_file: 376,376
+raw_kfa_trades_2026_07,518,set aside,Exact duplicate; canonical row_in_file: 425,425
+raw_kfa_trades_2026_07,585,set aside,Identified test/non-business transaction; PARTY_NAME contains test indicator.,
+raw_kfa_trades_2026_07,591,set aside,Exact duplicate; canonical row_in_file: 282,282
+raw_kfa_trades_2026_07,604,set aside,Exact duplicate; canonical row_in_file: 441,441
+raw_kfa_trades_2026_07,649,set aside,Exact duplicate; canonical row_in_file: 342,342
+raw_kfa_trades_2026_08,74,set aside,Identified test/non-business transaction; PARTY_NAME contains test indicator.,
+raw_kfa_trades_2026_08,242,set aside,Exact duplicate; canonical row_in_file: 114,114
+raw_kfa_trades_2026_08,270,set aside,Identified test/non-business transaction; PARTY_NAME contains test indicator.,
+raw_kfa_trades_2026_08,298,set aside,Exact duplicate; canonical row_in_file: 296,296
+raw_kfa_trades_2026_08,325,set aside,Exact duplicate; canonical row_in_file: 206,206
+raw_kfa_trades_2026_08,523,set aside,Identified test/non-business transaction; PARTY_NAME contains test indicator.,
+raw_kfa_trades_2026_09,75,set aside,Exact duplicate; canonical row_in_file: 45,45
+raw_kfa_trades_2026_09,255,set aside,Exact duplicate; canonical row_in_file: 58,58
+raw_kfa_trades_2026_09,300,set aside,Exact duplicate; canonical row_in_file: 211,211
+raw_kfa_trades_2026_09,535,set aside,Exact duplicate; canonical row_in_file: 210,210
+raw_kfa_trades_2026_09,649,set aside,Exact duplicate; canonical row_in_file: 249,249
+raw_kfa_trades_2026_10,260,set aside,Exact duplicate; canonical row_in_file: 193,193
+raw_kfa_trades_2026_10,262,set aside,Exact duplicate; canonical row_in_file: 163,163
+raw_kfa_trades_2026_10,395,set aside,Exact duplicate; canonical row_in_file: 387,387
+raw_kfa_trades_2026_11,268,set aside,Exact duplicate; canonical row_in_file: 250,250
+raw_kfa_trades_2026_11,317,set aside,Identified test/non-business transaction; PARTY_NAME contains test indicator.,
+raw_kfa_trades_2026_11,356,set aside,Exact duplicate; canonical row_in_file: 32,32
+raw_kfa_trades_2026_11,462,set aside,Exact duplicate; canonical row_in_file: 153,153
