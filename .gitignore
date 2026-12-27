@@ -25,3 +25,6 @@ __pycache__/
 # Private mappings and pytest cache (added with units/farmer-code work)
 data/private/
 .pytest_cache/
+
+# Public Agmarknet downloads are not personal data and are kept as downloaded
+!data/public/agmarknet/*.csv
