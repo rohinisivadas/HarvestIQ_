@@ -124,8 +124,8 @@ def main() -> None:
 
         try:
             con.execute(f"""
-                CREATE OR REPLACE TABLE "{table_name}" AS
-                SELECT * FROM read_csv(
+                CREATE TABLE IF NOT EXISTS "{table_name}" AS
+                SELECT *, CAST('' AS VARCHAR) AS load_status FROM read_csv(
                     '{sql_path}',
                     all_varchar = true,
                     header = true,
