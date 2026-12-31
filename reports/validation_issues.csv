@@ -175,8 +175,8 @@ KFA_trades_2025_12.csv,93,ALL,Duplicate row,duplicate_check,WARNING,Duplicate tr
 KFA_trades_2025_12.csv,145,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
 KFA_trades_2025_12.csv,390,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
 KFA_trades_2025_12.csv,398,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
-KFA_trades_2025_12.csv,25,ALL,kf10070 2-dec-25 buy f1346 test entry 9627513306.0 narasapura nati export 1.0 kg 9.06 4079 nan 7-dec-25 nan nan nan,test_row_check,WARNING,Possible test or dummy transaction row detected
-KFA_trades_2025_12.csv,210,ALL,kf10129 2025-12-06 buy f1311 test 9106520307.0 mulbagal 1057 sauce 1.0 kg 50.78 5078 srinivaspur point 2025-12-09 cracked 10 nan,test_row_check,WARNING,Possible test or dummy transaction row detected
+KFA_trades_2025_12.csv,25,ALL,[REDACTED - TEST ROW],test_row_check,WARNING,Possible test or dummy transaction row detected
+KFA_trades_2025_12.csv,210,ALL,[REDACTED - TEST ROW],test_row_check,WARNING,Possible test or dummy transaction row detected
 KFA_trades_2026_01.csv,6,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
 KFA_trades_2026_01.csv,15,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
 KFA_trades_2026_01.csv,62,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
@@ -362,7 +362,7 @@ KFA_trades_2026_01.csv,343,ALL,Duplicate row,duplicate_check,WARNING,Duplicate t
 KFA_trades_2026_01.csv,359,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
 KFA_trades_2026_01.csv,363,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
 KFA_trades_2026_01.csv,373,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
-KFA_trades_2026_01.csv,193,ALL,kf10750 19-jan-26 sale h01 test entry nan nan local gola 1.0 crates 48.7 58444 direct-mt 21-01-2026 crate deposit nan ka-07-xxxx,test_row_check,WARNING,Possible test or dummy transaction row detected
+KFA_trades_2026_01.csv,193,ALL,[REDACTED - TEST ROW],test_row_check,WARNING,Possible test or dummy transaction row detected
 KFA_trades_2026_02.csv,33,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
 KFA_trades_2026_02.csv,35,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
 KFA_trades_2026_02.csv,100,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
@@ -911,7 +911,7 @@ KFA_trades_2026_04.csv,263,ALL,Duplicate row,duplicate_check,WARNING,Duplicate t
 KFA_trades_2026_04.csv,265,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
 KFA_trades_2026_04.csv,362,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
 KFA_trades_2026_04.csv,381,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
-KFA_trades_2026_04.csv,254,ALL,kf11874 24-apr-26 sale k01 test entry nan nan desi first 1.0 kg 258.06 41290 azadpur 02-05-2026 sorted at yard 8 pct ka07xxxx,test_row_check,WARNING,Possible test or dummy transaction row detected
+KFA_trades_2026_04.csv,254,ALL,[REDACTED - TEST ROW],test_row_check,WARNING,Possible test or dummy transaction row detected
 KFA_trades_2026_05.csv,7,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
 KFA_trades_2026_05.csv,13,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
 KFA_trades_2026_05.csv,57,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
@@ -1416,7 +1416,7 @@ KFA_trades_2026_06.csv,279,ALL,Duplicate row,duplicate_check,WARNING,Duplicate t
 KFA_trades_2026_06.csv,299,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
 KFA_trades_2026_06.csv,362,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
 KFA_trades_2026_06.csv,399,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
-KFA_trades_2026_06.csv,40,ALL,kf12683 02/06/26 pur f1406 test nan sugatur local c 1.0 crates 172.31 10338 mulbagal point 2026-06-07 sorted at yard 5% nan,test_row_check,WARNING,Possible test or dummy transaction row detected
+KFA_trades_2026_06.csv,40,ALL,[REDACTED - TEST ROW],test_row_check,WARNING,Possible test or dummy transaction row detected
 KFA_trades_2026_07.csv,45,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
 KFA_trades_2026_07.csv,60,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
 KFA_trades_2026_07.csv,162,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
@@ -1702,7 +1702,7 @@ KFA_trades_2026_07.csv,519,ALL,Duplicate row,duplicate_check,WARNING,Duplicate t
 KFA_trades_2026_07.csv,592,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
 KFA_trades_2026_07.csv,605,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
 KFA_trades_2026_07.csv,650,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
-KFA_trades_2026_07.csv,586,ALL,kf13576 13/07/26 purchase f1199 test 9162465986.0 malur local 3rd 1.0 crates 1140.0 34248 kolar yard 21-07-2026 rejected 2 crates 2 nan,test_row_check,WARNING,Possible test or dummy transaction row detected
+KFA_trades_2026_07.csv,586,ALL,[REDACTED - TEST ROW],test_row_check,WARNING,Possible test or dummy transaction row detected
 KFA_trades_2026_08.csv,5,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
 KFA_trades_2026_08.csv,6,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
 KFA_trades_2026_08.csv,28,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
@@ -1978,9 +1978,9 @@ KFA_trades_2026_08.csv,243,ALL,Duplicate row,duplicate_check,WARNING,Duplicate t
 KFA_trades_2026_08.csv,297,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
 KFA_trades_2026_08.csv,299,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
 KFA_trades_2026_08.csv,326,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
-KFA_trades_2026_08.csv,75,ALL,kf14133 2026-08-29 buy f1382 test 9504059954.0 srinivaspur desi 3rd 1.0 crates 172.16 10329 nan 2026-08-30 nan 10 nan,test_row_check,WARNING,Possible test or dummy transaction row detected
-KFA_trades_2026_08.csv,271,ALL,kf14306 21-08-2026 sale nan test entry nan nan hy b 1.0 crates 350.59 168282 chintamani 21/08/26 crate deposit 5% nan,test_row_check,WARNING,Possible test or dummy transaction row detected
-KFA_trades_2026_08.csv,524,ALL,kf13854 2026-08-04 purchase f1154 test entry 9259835519.0 malur desi first 1.0 crates 28.47 64061 srinivaspur point 05-08-2026 crate deposit 5% nan,test_row_check,WARNING,Possible test or dummy transaction row detected
+KFA_trades_2026_08.csv,75,ALL,[REDACTED - TEST ROW],test_row_check,WARNING,Possible test or dummy transaction row detected
+KFA_trades_2026_08.csv,271,ALL,[REDACTED - TEST ROW],test_row_check,WARNING,Possible test or dummy transaction row detected
+KFA_trades_2026_08.csv,524,ALL,[REDACTED - TEST ROW],test_row_check,WARNING,Possible test or dummy transaction row detected
 KFA_trades_2026_09.csv,5,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
 KFA_trades_2026_09.csv,16,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
 KFA_trades_2026_09.csv,17,PARTY_CODE,nan,not_empty,WARNING,Party code should not be empty
@@ -2726,4 +2726,4 @@ KFA_trades_2026_11.csv,251,ALL,Duplicate row,duplicate_check,WARNING,Duplicate t
 KFA_trades_2026_11.csv,269,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
 KFA_trades_2026_11.csv,357,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
 KFA_trades_2026_11.csv,463,ALL,Duplicate row,duplicate_check,WARNING,Duplicate transaction record detected
-KFA_trades_2026_11.csv,318,ALL,kf15797 15-nov-26 purchase f1145 test 9241241130.0 vemgal hy gola 1.0 crates 5.2 781 srinivaspur point 16-11-2026 nan 8 pct nan,test_row_check,WARNING,Possible test or dummy transaction row detected
+KFA_trades_2026_11.csv,318,ALL,[REDACTED - TEST ROW],test_row_check,WARNING,Possible test or dummy transaction row detected
