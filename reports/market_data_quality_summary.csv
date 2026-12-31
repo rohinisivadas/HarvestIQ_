@@ -1,0 +1,5 @@
+metric,value
+total_rows,722
+duplicate_records,0
+invalid_price_records,0
+missing_market_dates,8

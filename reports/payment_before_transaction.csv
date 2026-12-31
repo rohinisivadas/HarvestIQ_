@@ -1,0 +1,395 @@
+TXN_NO,TXN_DATE,TYPE,PARTY_CODE,PARTY_NAME,MOBILE,VILLAGE,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,MARKET,PAY_DATE,REMARKS,REJECT_PCT,TRUCK_NO,TXN_DATE_PARSED,PAY_DATE_PARSED,SOURCE_FILE,DATE_DIFFERENCE_DAYS
+KF10265,03-12-2025,PUR,F1208,Nagaraj M,9301440300,Sugatur,Local,First,30,Qtl,141.14,28229,Mulbagal point,2025-12-05,crate deposit,10,,2025-12-03,2025-05-12,KFA_trades_2025_12.csv,205
+KF10308,04/12/25,Purchase,F1417,Ramesh K,9135307761,Malur,1057,3rd,20,Crates,49.7,994,Mulbagal point,2025-12-04,crate deposit,8 pct,,2025-12-04,2025-04-12,KFA_trades_2025_12.csv,236
+KF10227,10-12-2025,Buy,F1202,Krishnappa K,9415386135,Vemgal,Saaho,C,1.5,Qtl,52.23,522,Srinivaspur point,07-12-2025,,0,,2025-12-10,2025-12-07,KFA_trades_2025_12.csv,3
+KF10044,1-Dec-25,Purchase,F1287,Narayanaswamy Gowda,9672169042,Chintamani,Nati,Export,300,Kg,830,2487,Srinivaspur point,2025-12-01,rejected 2 crates,5%,,2025-12-01,2025-01-12,KFA_trades_2025_12.csv,323
+KF10384,03-12-2025,Dispatch,H01,Kolar APMC - Sri Balaji Traders,,,Hy,Medium,240,Crates,105.59,25341,Azadpur,2025-12-04,cracked,,KA07XXXX,2025-12-03,2025-04-12,KFA_trades_2025_12.csv,235
+KF10335,28-12-2025,SALE,S01,Chennai Koyambedu agent,,,Hybrid,First,80,Crates,130.09,10407,Chintamani,25-Dec-25,,0,,2025-12-28,2025-12-25,KFA_trades_2025_12.csv,3
+KF10197,2025-12-12,Purchase,F1411,Manjunath Kumar,,Bangarpet,Desi,Gola,80,Crates,53.08,4247,Mulbagal point,09/12/25,,0,,2025-12-12,2025-12-09,KFA_trades_2025_12.csv,3
+KF10157,7-Dec-25,Purchase,F1073,Ramappa Naidu,9992664135,Vemgal,Local,Second,60,Crates,107.73,6464,Mulbagal point,2025-12-07,cracked,5%,,2025-12-07,2025-07-12,KFA_trades_2025_12.csv,148
+KF10381,10-12-2025,Sale,S01,Kolar APMC - Sri Balaji Traders,,,Arka Rakshak,1st,7200,Kg,124.72,59866,Chintamani,2025-12-10,,2,,2025-12-10,2025-10-12,KFA_trades_2025_12.csv,59
+KF10319,03/12/25,Buy,F1310,Narayanaswamy Swamy,9443028722,Shidlaghatta,Local,2nd,200,Crates,92.7,18540,Srinivaspur point,2025-12-08,sorted at yard,2,,2025-12-03,2025-08-12,KFA_trades_2025_12.csv,113
+KF10254,10-12-2025,PUR,F1297,Chikkanna Swamy,9162846783,Bangarpet,Desi,Gola,22.5,Qtl,53.96,8094,Kolar yard,2025-12-11,cracked,0,,2025-12-10,2025-11-12,KFA_trades_2025_12.csv,28
+KF10250,09-12-2025,Purchase,F1355,Chikkanna Naidu,9148432074,Kolar Rural,Nati,2nd,1200,Kg,98.09,7847,Kolar yard,2025-12-09,,8 pct,,2025-12-09,2025-09-12,KFA_trades_2025_12.csv,88
+KF10289,23-Dec-25,Buy,F1135,Nagaraj Reddy,,Srinivaspur,Nati,First,900,Kg,119.66,7180,Mulbagal point,20/12/25,rain,5,,2025-12-23,2025-12-20,KFA_trades_2025_12.csv,3
+KF10115,31/12/25,Purchase,F1357,Srinivas Reddy,,Malur,Saaho,2nd,1200,Kg,94.44,7555,,28-12-2025,,5,,2025-12-31,2025-12-28,KFA_trades_2025_12.csv,3
+KF10346,4-Dec-25,Sale,K01,Delhi Azadpur - Malik & Co,,,Hy,Gola,1200,Crates,52.23,62672,Azadpur,2025-12-06,cracked,5%,KA-07-XXXX,2025-12-04,2025-06-12,KFA_trades_2025_12.csv,175
+KF10027,22-12-2025,Buy,F1012,Anjinappa Kumar,9358464523,Kolar Rural,Arka Rakshak,Medium,80,Crates,730,8748,Mulbagal point,19-Dec-25,,2,,2025-12-22,2025-12-19,KFA_trades_2025_12.csv,3
+KF10083,3-Dec-25,PUR,F1214,Venkatesh Swamy,,Narasapura,Local,Export,300,Kg,124.78,2496,Srinivaspur point,2025-12-03,rejected 2 crates,5%,,2025-12-03,2025-03-12,KFA_trades_2025_12.csv,266
+KF10153,03/12/25,Purchase,F1371,Ramesh Swamy,9688162265,Srinivaspur,Arka Rakshak,Sauce,150,Crates,3.43,7713,Mulbagal point,2025-12-06,,,,2025-12-03,2025-06-12,KFA_trades_2025_12.csv,174
+KF10122,30-12-2025,Purchase,F1066,Gowramma Reddy,9588764205,Mulbagal,NATI,1st,300,Kg,139.8,2796,Kolar yard,27-12-2025,,0,,2025-12-30,2025-12-27,KFA_trades_2025_12.csv,3
+KF10303,05-12-2025,PUR,F1100,Chikkanna Kumar,9885472199,Narasapura,Saaho,Medium,20,Crates,109.33,2187,,2025-12-06,cracked,5%,,2025-12-05,2025-06-12,KFA_trades_2025_12.csv,176
+KF10164,2025-12-11,PUR,F1322,Nagaraj M,9381038893,Vemgal,Desi,C,30,Crates,360,1619,Mulbagal point,2025-12-08,sorted at yard,5%,,2025-11-12,2025-08-12,KFA_trades_2025_12.csv,92
+KF10344,07-12-2025,Sale,C01,Sri Balaji Trader,,,Saaho,Gola,4800,Kg,57.66,18451,Kolar APMC,04-12-2025,crate deposit,,,2025-12-07,2025-12-04,KFA_trades_2025_12.csv,3
+KF10430,2026-01-06,Purchase,F1238,Nagaraj Swamy,9241008138,Sugatur,1057,Medium,100,Crates,84.8,8480,,08-01-2026,rejected 2 crates,10,,2026-06-01,2026-01-08,KFA_trades_2026_01.csv,144
+KF10665,20-01-2026,Buy,,Shivanna Naidu,9775683415,Shidlaghatta,Arka Rakshak,Export,60,Crates,105.78,6347,,17-01-2026,cracked,2,,2026-01-20,2026-01-17,KFA_trades_2026_01.csv,3
+KF10650,2026-01-06,PUR,F1362,Venkatesh M,9408221049,Shidlaghatta,Saaho,C,30,Crates,3.09,1389,Srinivaspur point,14-01-2026,,,,2026-06-01,2026-01-14,KFA_trades_2026_01.csv,138
+KF10728,2026-01-12,Sale,K01,Kolar APMC - Sri Balaji Traders,,,Hybrid,Second,480,Crates,84.36,40491,Kolar APMC,17-01-2026,sorted at yard,2,,2026-12-01,2026-01-17,KFA_trades_2026_01.csv,318
+KF10520,2026-01-02,PUR,F1377,Chikkanna K,9345499185,Malur,Nati,Second,60,Crates,5.18,4666,Kolar yard,02/01/26,rain,0,,2026-02-01,2026-01-02,KFA_trades_2026_01.csv,30
+KF10467,2026-01-10,PUR,F1250,Muniyappa K,9775884743,Sugatur,Hy,C,40,Crates,46.92,18770,Mulbagal point,2026-01-22,,5%,,2026-10-01,2026-01-22,KFA_trades_2026_01.csv,252
+KF10591,2026-01-02,Purchase,F1122,Chikkanna Naidu,,Mulbagal,Arka Rakshak,Medium,150,Crates,76.96,11544,Srinivaspur point,2-Jan-26,,,,2026-02-01,2026-01-02,KFA_trades_2026_01.csv,30
+KF10608,2026-01-06,PUR,F1380,Krishnappa K,9308268659,Chintamani,Hybrid,Sauce,150,Crates,43.13,6470,,11-01-2026,,8 pct,,2026-06-01,2026-01-11,KFA_trades_2026_01.csv,141
+KF10560,2026-01-06,PUR,F1274,Chikkanna K,9539929777,Kolar Rural,1057,2nd,200,Crates,83.6,16721,,06/01/26,,2,,2026-06-01,2026-01-06,KFA_trades_2026_01.csv,146
+KF10723,2026-01-07,Sale,H01,Delhi Azadpur - Malik & Co,,,HYBRID,2nd,480,Crates,92.4,44353,Kolar APMC,12-01-2026,rain,0,,2026-07-01,2026-01-12,KFA_trades_2026_01.csv,170
+KF10599,2026-01-03,PUR,F1166,Anjinappa Reddy,9685097214,Vemgal,NATI,1st,20,Crates,108.91,2178,Srinivaspur point,04/01/26,rejected 2 crates,10,,2026-03-01,2026-01-04,KFA_trades_2026_01.csv,56
+KF10768,2026-01-04,Sale,M01,Sauce factory Hosur,,,Nati,Second,2400,Kg,550,13308,Kolar,12/01/26,rejected 2 crates,5,,2026-04-01,2026-01-12,KFA_trades_2026_01.csv,79
+KF10519,2026-01-07,Buy,F1030,Gowramma Gowda,9122607956,Sugatur,HYBRID,A,40,Crates,108.2,4328,Kolar yard,09-01-2026,,,,2026-07-01,2026-01-09,KFA_trades_2026_01.csv,173
+KF10623,2026-01-10,Purchase,F1297,Chikkanna Swamy,9162846783,Bangarpet,Local,B,10,Crates,91.68,917,Srinivaspur point,2026-01-13,crate deposit,,,2026-10-01,2026-01-13,KFA_trades_2026_01.csv,261
+KF10545,2026-01-07,Purchase,F1020,Manjunath Kumar,9905255861,Mulbagal,Nati,Second,60,Crates,79.72,4783,Srinivaspur point,08/01/26,crate deposit,2,,2026-07-01,2026-01-08,KFA_trades_2026_01.csv,174
+KF10422,2026-01-10,PUR,F1050,Krishnappa Swamy,,Malur,NATI,Export,1500,Kg,99.61,9961,Mulbagal point,13-Jan-26,sorted at yard,,,2026-10-01,2026-01-13,KFA_trades_2026_01.csv,261
+KF10457,2026-01-12,PUR,F1001,Muniyappa Shetty,9352517494,Mulbagal,Nati,Second,100,Crates,87.37,8737,Srinivaspur point,12-01-2026,,8 pct,,2026-12-01,2026-01-12,KFA_trades_2026_01.csv,323
+KF10698,2026-01-05,Purchase,F1017,Ramappa Gowda,9386047551,Shidlaghatta,Hy,Medium,150,Crates,5.19,11685,Mulbagal point,6-Jan-26,rain,,,2026-05-01,2026-01-06,KFA_trades_2026_01.csv,115
+KF10594,2026-01-04,Purchase,F1199,Manjunath Kumar,9162465986,Malur,Nati,C,20,Crates,49.16,983,Mulbagal point,05/01/26,rain,8 pct,,2026-04-01,2026-01-05,KFA_trades_2026_01.csv,86
+KF10707,2026-01-10,PUR,F1148,Shivanna Swamy,,Narasapura,Saaho,Sauce,40,Crates,300,1808,Kolar yard,10-01-2026,crate deposit,5,,2026-10-01,2026-01-10,KFA_trades_2026_01.csv,264
+KF10526,30-01-2026,PUR,F1410,Manjunath Shetty,9131291678,Srinivaspur,Nati,Second,40,Crates,610,3678,,2026-01-27,,2,,2026-01-30,2026-01-27,KFA_trades_2026_01.csv,3
+KF10693,2026-01-03,Buy,F1013,Krishnappa Reddy,9944501742,Chintamani,1057,2nd,80,Crates,92.17,7374,,1-Jan-26,,,,2026-03-01,2026-01-01,KFA_trades_2026_01.csv,59
+KF10425,2026-01-08,Purchase,F1152,Lakshmamma M,9533569906,Mulbagal,Arka Rakshak,Gola,40,Crates,47.87,1915,,10-Jan-26,rain,5,,2026-08-01,2026-01-10,KFA_trades_2026_01.csv,203
+KF10652,03/01/26,Buy,F1032,Venkatesh Shetty,9662633474,Mulbagal,Desi,A,10,Crates,7.26,1089,,1-Jan-26,sorted at yard,5%,,2026-01-03,2026-01-01,KFA_trades_2026_01.csv,2
+KF10516,2026-01-04,PUR,,Manjunath Shetty,9944530794,Bangarpet,Hybrid,1st,40,Crates,104.15,4166,,5-Jan-26,rain,5,,2026-04-01,2026-01-05,KFA_trades_2026_01.csv,86
+KF10642,2026-01-11,Purchase,,Gowramma Gowda,,Bangarpet,NATI,Medium,40,Crates,83.37,3335,,12-01-2026,cracked,5,,2026-11-01,2026-01-12,KFA_trades_2026_01.csv,293
+KF10648,2026-01-02,Buy,F1344,Srinivas Gowda,,Mulbagal,1057,3rd,20,Crates,3.02,906,Kolar yard,05/01/26,sorted at yard,10,,2026-02-01,2026-01-05,KFA_trades_2026_01.csv,27
+KF10756,2026-01-04,Dispatch,D01,Hyderabad Bowenpally agent,,,Saaho,First,1600,Crates,7.86,188578,Direct-MT,12-01-2026,,,KA-07-XXXX,2026-04-01,2026-01-12,KFA_trades_2026_01.csv,79
+KF10998,2026-02-05,Purchase,F1083,Krishnappa Kumar,9182130598,Vemgal,Desi,Export,10,Crates,123.73,1237,Srinivaspur point,08-02-2026,rejected 2 crates,0,,2026-05-02,2026-02-08,KFA_trades_2026_02.csv,83
+KF11020,2026-02-06,Purchase,F1114,Shivanna Kumar,9614569173,Vemgal,HYBRID,C,200,Crates,54.44,10889,Kolar yard,14/02/26,,5%,,2026-06-02,2026-02-14,KFA_trades_2026_02.csv,108
+KF11094,24-02-2026,Purchase,F1306,Krishnappa Shetty,,Malur,Hy,B,600,Kg,6.48,3887,,2026-03-01,rain,0,,2026-02-24,2026-01-03,KFA_trades_2026_02.csv,52
+KF10961,2026-02-07,PUR,F1292,Gowramma Reddy,9248654086,Kolar Rural,Nati,Gola,30,Qtl,57.03,11407,,08/02/26,,2,,2026-07-02,2026-02-08,KFA_trades_2026_02.csv,144
+KF11019,2026-02-08,PUR,F1385,Venkatesh Shetty,9968511286,Srinivaspur,NATI,A,10,Crates,136.19,1362,Mulbagal point,11-02-2026,sorted at yard,,,2026-08-02,2026-02-11,KFA_trades_2026_02.csv,172
+KF10815,2026-02-07,Buy,F1244,Nagaraj Swamy,9247483924,Shidlaghatta,Local,3rd,10,Crates,51.87,519,Mulbagal point,12-02-2026,cracked,,,2026-07-02,2026-02-12,KFA_trades_2026_02.csv,140
+KF11125,26/02/26,SALE,S01,Sauce factory Hosur,,,Arka Rakshak,3rd,1600,Crates,3.98,95604,Kolar,2026-03-01,rejected 2 crates,0,KA07XXXX,2026-02-26,2026-01-03,KFA_trades_2026_02.csv,54
+KF11105,2026-02-04,Dispatch,K01,FreshCart (modern trade),,,Hy,A,24000,Kg,132.28,211652,Chintamani,12-02-2026,rejected 2 crates,,KA-07-XXXX,2026-04-02,2026-02-12,KFA_trades_2026_02.csv,49
+KF11148,2026-02-07,SALE,H01,Sri Balaji Trader,,,Desi,Sauce,9600,Kg,57.49,36795,KOLAR,2026-02-19,,8 pct,KA07XXXX,2026-07-02,2026-02-19,KFA_trades_2026_02.csv,133
+KF11044,2026-02-09,Purchase,F1063,Anjinappa Gowda,9378159120,Srinivaspur,NATI,1st,20,Crates,9.12,2736,Srinivaspur point,12-02-2026,cracked,2,,2026-09-02,2026-02-12,KFA_trades_2026_02.csv,202
+KF11106,2026-02-11,SALE,K01,Delhi Azadpur - Malik & Co,,,Hy,Sauce,24000,Kg,59.49,95186,Hosur,12/02/26,sorted at yard,5%,KA07XXXX,2026-11-02,2026-02-12,KFA_trades_2026_02.csv,263
+KF11168,28-02-2026,Dispatch,K01,FreshCart (modern trade),,,Hy,Gola,800,Crates,54.15,43316,Azadpur,2026-02-25,crate deposit,,,2026-02-28,2026-02-25,KFA_trades_2026_02.csv,3
+KF10955,04/02/26,PUR,F1396,Srinivas M,9914358033,Mulbagal,Nati,Gola,3000,Kg,57.69,11537,Kolar yard,01/02/26,,5%,,2026-02-04,2026-02-01,KFA_trades_2026_02.csv,3
+KF10899,25-02-2026,Purchase,F1398,Manjunath M,9210886809,Shidlaghatta,HYBRID,Sauce,1200,Kg,3.57,4286,Mulbagal point,2026-03-02,,0,,2026-02-25,2026-02-03,KFA_trades_2026_02.csv,22
+KF11141,2026-02-07,SALE,M01,Chennai Koyambedu agent,,,1057,C,48,Qtl,400,19254,KOLAR,15-02-2026,crate deposit,0,KA07XXXX,2026-07-02,2026-02-15,KFA_trades_2026_02.csv,137
+KF11034,2026-02-03,PUR,F1102,Anjinappa Naidu,9192304262,Narasapura,Nati,C,3000,Kg,56.94,11387,Mulbagal point,03-02-2026,crate deposit,0,,2026-03-02,2026-02-03,KFA_trades_2026_02.csv,27
+KF10875,2026-02-08,PUR,F1329,Krishnappa Naidu,9771984465,Srinivaspur,Nati,Second,20,Crates,6.3,1891,Srinivaspur point,20/02/26,cracked,2,,2026-08-02,2026-02-20,KFA_trades_2026_02.csv,163
+KF11026,2026-02-07,Buy,,Manjunath M,,Malur,Nati,1st,3000,Kg,123.54,24708,,09-02-2026,crate deposit,5%,,2026-07-02,2026-02-09,KFA_trades_2026_02.csv,143
+KF10819,2026-02-10,Purchase,F1373,Chikkanna Kumar,9696531151,Kolar Rural,HYBRID,Second,30,Crates,97.26,2918,,10-02-2026,,5%,,2026-10-02,2026-02-10,KFA_trades_2026_02.csv,234
+KF10859,2026-02-11,Buy,F1106,Anjinappa Kumar,9675165069,Mulbagal,Saaho,3rd,450,Kg,49.34,1480,Srinivaspur point,13/02/26,,10,,2026-11-02,2026-02-13,KFA_trades_2026_02.csv,262
+KF10799,01-02-2026,Purchase,F1237,Ramappa Swamy,9193203957,Malur,Saaho,Second,600,Kg,107.13,4285,Mulbagal point,2026-02-01,,8 pct,,2026-02-01,2026-01-02,KFA_trades_2026_02.csv,30
+KF10842,2026-02-03,PUR,F1086,Lakshmamma Naidu,9376993901,Sugatur,Local,Sauce,200,Crates,3.81,11443,Mulbagal point,6-Feb-26,,2,,2026-03-02,2026-02-06,KFA_trades_2026_02.csv,24
+KF11058,2026-02-06,Purchase,F1339,Srinivas Reddy,9854794160,Chintamani,Arka Rakshak,Second,60,Crates,94.24,5654,Kolar yard,08-02-2026,cracked,2,,2026-06-02,2026-02-08,KFA_trades_2026_02.csv,114
+KF10873,2026-02-09,Buy,F1291,Venkatesh Swamy,,Malur,HYBRID,2nd,150,Kg,97.8,978,Mulbagal point,17/02/26,rejected 2 crates,,,2026-09-02,2026-02-17,KFA_trades_2026_02.csv,197
+KF10996,24/02/26,Buy,F1008,Chikkanna Reddy,9324173519,Kolar Rural,Local,1st,80,Crates,8.64,10374,Kolar yard,2026-03-01,cracked,0,,2026-02-24,2026-01-03,KFA_trades_2026_02.csv,52
+KF11166,2026-02-03,SALE,D01,Delhi Azadpur - Malik & Co,,,Saaho,3rd,480,Crates,3.51,25265,KOLAR,3-Feb-26,cracked,5,KA07XXXX,2026-03-02,2026-02-03,KFA_trades_2026_02.csv,27
+KF10969,2026-02-07,Purchase,F1299,Ramesh Kumar,9275412494,Kolar Rural,Desi,Sauce,10,Crates,53.89,539,Mulbagal point,04-02-2026,rain,5,,2026-07-02,2026-02-04,KFA_trades_2026_02.csv,148
+KF10992,2026-02-05,Buy,F1094,Ramappa Kumar,9126426094,Mulbagal,Nati,Sauce,20,Crates,48.84,1075,Mulbagal point,17-Feb-26,,5,,2026-05-02,2026-02-17,KFA_trades_2026_02.csv,74
+KF11362,30-Mar-26,PUR,F1088,Anjinappa Shetty,9141094974,Narasapura,Local,A,60,Crates,178.21,10693,Mulbagal point,2026-04-01,sorted at yard,5%,,2026-03-30,2026-01-04,KFA_trades_2026_03.csv,85
+KF11512,2026-03-08,Sale,C01,Chennai Koyambedu agent,,,Hy,A,480,Crates,190.39,91389,Hosur,20-03-2026,,0,,2026-08-03,2026-03-20,KFA_trades_2026_03.csv,136
+KF11249,29-03-2026,PUR,F1285,Narayanaswamy M,9667205233,Mulbagal,Nati,B,100,Crates,140.24,14024,Mulbagal point,2026-04-01,,8 pct,,2026-03-29,2026-01-04,KFA_trades_2026_03.csv,84
+KF11459,2026-03-08,PUR,,Lakshmamma Swamy,9839575716,Srinivaspur,Saaho,Medium,150,Crates,150.18,22527,Kolar yard,09-03-2026,,,,2026-08-03,2026-03-09,KFA_trades_2026_03.csv,147
+KF11300,31/03/26,Purchase,F1283,Ramesh Gowda,9991838249,Chintamani,Local,C,60,Crates,73.87,4432,,2026-04-01,crate deposit,,,2026-03-31,2026-01-04,KFA_trades_2026_03.csv,86
+KF11426,2026-03-12,Buy,F1149,Ramappa Swamy,9381528117,Sugatur,Nati,Export,150,Crates,185.78,27867,Srinivaspur point,20-03-2026,cracked,0,,2026-12-03,2026-03-20,KFA_trades_2026_03.csv,258
+KF11173,2026-03-06,PUR,F1057,Ramesh K,9976025705,Narasapura,Desi,Export,900,Kg,176.03,10562,,07-03-2026,cracked,5%,,2026-06-03,2026-03-07,KFA_trades_2026_03.csv,88
+KF11420,2026-03-12,Purchase,F1062,Manjunath K,9746913699,Bangarpet,Arka Rakshak,1st,900,Kg,196.0,11760,Kolar yard,2026-03-20,,10,,2026-12-03,2026-03-20,KFA_trades_2026_03.csv,258
+KF11219,2026-03-04,PUR,F1072,Gowramma Shetty,,Sugatur,Nati,Sauce,200,Crates,79.68,15936,Mulbagal point,04-03-2026,sorted at yard,5,,2026-04-03,2026-03-04,KFA_trades_2026_03.csv,30
+KF11251,2026-03-09,Buy,F1389,Ramesh K,9808133455,Sugatur,Desi,Export,3,Qtl,12.18,3653,Srinivaspur point,17-03-2026,cracked,5,,2026-09-03,2026-03-17,KFA_trades_2026_03.csv,170
+KF11366,2026-03-11,Buy,F1367,Venkatesh K,9320343668,Shidlaghatta,Hybrid,B,2250,Kg,10.79,24271,Kolar yard,11-03-2026,rain,0,,2026-11-03,2026-03-11,KFA_trades_2026_03.csv,237
+KF11182,31-Mar-26,Buy,F1152,Lakshmamma M,9533569906,Mulbagal,Hybrid,Sauce,200,Crates,78.41,15682,Srinivaspur point,2026-04-03,,5,,2026-03-31,2026-03-04,KFA_trades_2026_03.csv,27
+KF11253,2026-03-08,Buy,F1234,Nagaraj M,9204134358,Bangarpet,HYBRID,Gola,150,Crates,80.32,12047,Mulbagal point,20/03/26,cracked,2,,2026-08-03,2026-03-20,KFA_trades_2026_03.csv,136
+KF11255,24/03/26,Buy,F1235,Srinivas Naidu,9381714759,Mulbagal,HYBRID,Medium,100,Crates,150.64,15064,Mulbagal point,21/03/26,,2,,2026-03-24,2026-03-21,KFA_trades_2026_03.csv,3
+KF11522,2026-03-11,Sale,K01,Chennai Koyambedu agent,,,NATI,Gola,2400,Kg,80.53,12885,Hosur,11-03-2026,cracked,8 pct,KA07XXXX,2026-11-03,2026-03-11,KFA_trades_2026_03.csv,237
+KF11366,2026-03-11,Buy,F1367,Venkatesh K,9320343668,Shidlaghatta,Hybrid,B,2250,Kg,10.79,24271,Kolar yard,11-03-2026,rain,0,,2026-11-03,2026-03-11,KFA_trades_2026_03.csv,237
+KF11180,2026-03-05,Purchase,F1128,Ramappa M,9287566926,Vemgal,NATI,Export,80,Crates,12.56,15075,Mulbagal point,08/03/26,,2,,2026-05-03,2026-03-08,KFA_trades_2026_03.csv,56
+KF11478,2026-03-04,Sale,H01,Hyderabad Bowenpally agent,,,Nati,Export,480,Crates,203.2,97538,Chintamani,05-03-2026,rain,5%,KA07XXXX,2026-04-03,2026-03-05,KFA_trades_2026_03.csv,29
+KF11247,2026-03-06,PUR,F1068,Manjunath Naidu,9413111122,Bangarpet,Local,Gola,12,Qtl,480,5727,Kolar yard,06-03-2026,cracked,5%,,2026-06-03,2026-03-06,KFA_trades_2026_03.csv,89
+KF11296,2026-03-27,PUR,F1213,Gowramma Kumar,9344110346,Narasapura,HYBRID,Sauce,100,Crates,74.81,74810,Mulbagal point,2026-04-01,sorted at yard,0,,2026-03-27,2026-01-04,KFA_trades_2026_03.csv,82
+KF11903,2026-04-07,SALE,C01,Sri Balaji Trader,,,NATI,Sauce,1200,Kg,8.12,9739,Chintamani,7-Apr-26,rejected 2 crates,5,KA-07-XXXX,2026-07-04,2026-04-07,KFA_trades_2026_04.csv,88
+KF11642,2026-04-12,Purchase,F1091,Chikkanna K,9734172173,Vemgal,HYBRID,2nd,20,Crates,13.12,3935,Kolar yard,14/04/26,,10,,2026-12-04,2026-04-14,KFA_trades_2026_04.csv,234
+KF11794,25-Apr-26,Buy,F1057,Ramesh K,9976025705,Narasapura,Hybrid,Sauce,20,Crates,110.24,2205,Srinivaspur point,2026-05-03,crate deposit,10,,2026-04-25,2026-03-05,KFA_trades_2026_04.csv,51
+KF11648,2026-04-05,PUR,F1094,Ramappa Kumar,9126426094,Mulbagal,HYBRID,2nd,30,Crates,13.02,5272,,8-Apr-26,,,,2026-05-04,2026-04-08,KFA_trades_2026_04.csv,26
+KF11945,2026-04-07,SALE,K01,Kolar APMC - Sri Balaji Traders,,,Arka Rakshak,Sauce,2400,Kg,115.44,18471,Hosur,15/04/26,crate deposit,10,,2026-07-04,2026-04-15,KFA_trades_2026_04.csv,80
+KF11786,01-04-2026,Buy,F1086,Lakshmamma Naidu,9376993901,Sugatur,HYBRID,1st,450,Kg,17.7,7967,Mulbagal point,2026-04-01,,8 pct,,2026-04-01,2026-01-04,KFA_trades_2026_04.csv,87
+KF11703,2026-04-11,Purchase,F1344,Srinivas Gowda,9489625092,Mulbagal,Hybrid,First,60,Crates,249.17,14950,Kolar yard,16/04/26,cracked,5%,,2026-11-04,2026-04-16,KFA_trades_2026_04.csv,202
+KF11873,2026-04-11,Sale,C01,FreshCart (modern trade),,,Hybrid,2nd,640,Crates,16.58,159123,Chintamani,11/04/26,crate deposit,,,2026-11-04,2026-04-11,KFA_trades_2026_04.csv,207
+KF11548,2026-04-05,Purchase,F1116,Anjinappa Kumar,9950918859,Malur,HYBRID,B,15,Qtl,233.26,23326,Srinivaspur point,6-Apr-26,,2,,2026-05-04,2026-04-06,KFA_trades_2026_04.csv,28
+KF11730,2026-04-08,Buy,F1090,Lakshmamma Reddy,9420479941,Kolar Rural,NATI,2nd,6,Qtl,219.7,8788,Kolar yard,16/04/26,,5%,,2026-08-04,2026-04-16,KFA_trades_2026_04.csv,110
+KF11673,2026-04-06,Purchase,F1005,Shivanna Shetty,9339084609,Sugatur,Saaho,Gola,200,Crates,113.75,22750,,14-04-2026,sorted at yard,5,,2026-06-04,2026-04-14,KFA_trades_2026_04.csv,51
+KF11550,2026-04-10,Buy,F1280,Chikkanna M,,Malur,1057,3rd,3,Qtl,120.4,2408,Srinivaspur point,12/04/26,,,,2026-10-04,2026-04-12,KFA_trades_2026_04.csv,175
+KF11828,14-Apr-26,Buy,F1262,Ramesh Gowda,9639726408,Sugatur,Nati,Gola,20,Crates,750,2247,,11/04/26,cracked,,,2026-04-14,2026-04-11,KFA_trades_2026_04.csv,3
+KF11793,2026-04-26,PUR,F1122,Chikkanna Naidu,9271386824,Mulbagal,1057,A,1200,Kg,280.68,22454,Mulbagal point,2026-05-04,,5,,2026-04-26,2026-04-05,KFA_trades_2026_04.csv,21
+KF11796,07/04/26,Buy,F1213,Gowramma Kumar,9344110346,Narasapura,1057,Second,10,Crates,194.05,1941,Kolar yard,2026-04-04,rejected 2 crates,,,2026-04-07,2026-04-04,KFA_trades_2026_04.csv,3
+KF11951,2026-04-09,SALE,K01,Chennai Koyambedu agent,,,Saaho,First,12000,Kg,17.82,213790,Kolar APMC,09-04-2026,rejected 2 crates,5,,2026-09-04,2026-04-09,KFA_trades_2026_04.csv,148
+KF11570,2026-04-08,PUR,F1095,Chikkanna Kumar,9662854415,Vemgal,1057,Sauce,20,Crates,120.81,2416,Srinivaspur point,13-04-2026,sorted at yard,,,2026-08-04,2026-04-13,KFA_trades_2026_04.csv,113
+KF11808,2026-04-08,PUR,F1215,Manjunath Naidu,,Kolar Rural,Hy,Second,100,Crates,205.1,20510,,20-04-2026,,2,,2026-08-04,2026-04-20,KFA_trades_2026_04.csv,106
+KF11574,20-Apr-26,Purchase,F1303,Srinivas Shetty,,Kolar Rural,Desi,Medium,100,Crates,233.67,23367,Srinivaspur point,2026-05-02,,5%,,2026-04-20,2026-02-05,KFA_trades_2026_04.csv,74
+KF11879,30-04-2026,Sale,M01,Sauce factory Hosur,,,1057,A,240,Crates,299.31,71835,Azadpur,27-Apr-26,,5,,2026-04-30,2026-04-27,KFA_trades_2026_04.csv,3
+KF11777,2026-04-09,Purchase,F1409,Nagaraj Reddy,9518675585,Bangarpet,Nati,Medium,22.5,Qtl,14.64,32937,Srinivaspur point,14-04-2026,crate deposit,,,2026-09-04,2026-04-14,KFA_trades_2026_04.csv,143
+KF11664,2026-04-06,Buy,,Muniyappa Naidu,9257864118,Shidlaghatta,Desi,2nd,3,Qtl,15.59,4677,,14-Apr-26,,,,2026-06-04,2026-04-14,KFA_trades_2026_04.csv,51
+KF11950,2026-04-10,SALE,M01,Delhi Azadpur - Malik & Co,,,Saaho,C,160,Crates,116.62,18659,Kolar,10-04-2026,,5,KA07XXXX,2026-10-04,2026-04-10,KFA_trades_2026_04.csv,177
+KF11860,2026-04-08,PUR,F1152,Lakshmamma M,9533569906,Mulbagal,Arka Rakshak,Export,150,Crates,18.81,42315,Kolar yard,08-04-2026,,,,2026-08-04,2026-04-08,KFA_trades_2026_04.csv,118
+KF11907,2026-04-05,Sale,M01,Delhi Azadpur - Malik & Co,,,Local,First,800,Crates,20.77,249261,Azadpur,13-04-2026,sorted at yard,8 pct,,2026-05-04,2026-04-13,KFA_trades_2026_04.csv,21
+KF11691,23/04/26,Buy,F1171,Ramesh Kumar,9742066254,Srinivaspur,HYBRID,Sauce,450,Kg,7.56,3402,,20/04/26,rain,,,2026-04-23,2026-04-20,KFA_trades_2026_04.csv,3
+KF11774,2026-04-08,Buy,F1125,Gowramma Gowda,9115932441,Shidlaghatta,Desi,B,20,Crates,194.45,3889,Mulbagal point,09-04-2026,crate deposit,,,2026-08-04,2026-04-09,KFA_trades_2026_04.csv,117
+KF11558,20-04-2026,PUR,F1087,Gowramma Reddy,9223056094,Sugatur,1057,Medium,20,Crates,14.5,4350,Mulbagal point,2026-05-02,crate deposit,5%,,2026-04-20,2026-02-05,KFA_trades_2026_04.csv,74
+KF11849,2026-04-11,Buy,F1248,Srinivas K,9834338449,Bangarpet,Saaho,Gola,100,Crates,7.46,11190,Mulbagal point,11-04-2026,crate deposit,8 pct,,2026-11-04,2026-04-11,KFA_trades_2026_04.csv,207
+KF11999,2026-05-08,PUR,F1206,Muniyappa Reddy,9561059807,Vemgal,HYBRID,Medium,300,Kg,297.65,5953,Kolar yard,08-05-2026,,,,2026-08-05,2026-05-08,KFA_trades_2026_05.csv,89
+KF12385,2026-05-19,Sale,D01,Kolar APMC - Sri Balaji Traders,,,1057,Second,160,Crates,21.47,51527,Direct-MT,16-05-2026,crate deposit,,,2026-05-19,2026-05-16,KFA_trades_2026_05.csv,3
+KF12281,20-05-2026,Purchase,F1259,Srinivas Swamy,9111458781,Vemgal,HYBRID,1st,150,Crates,340.07,51011,Mulbagal point,17-May-26,rain,5%,,2026-05-20,2026-05-17,KFA_trades_2026_05.csv,3
+KF12061,2026-05-09,Purchase,F1113,Muniyappa Shetty,9987685867,Bangarpet,Desi,B,3000,Kg,305.56,67223,Kolar yard,12-05-2026,rejected 2 crates,,,2026-09-05,2026-05-12,KFA_trades_2026_05.csv,116
+KF12071,2026-05-07,Buy,F1172,Anjinappa Reddy,9826290972,Shidlaghatta,Nati,Gola,80,Crates,9.22,11062,Mulbagal point,19-05-2026,cracked,,,2026-07-05,2026-05-19,KFA_trades_2026_05.csv,47
+KF12460,2026-05-10,Sale,M01,FreshCart (modern trade),,,Local,First,80,Crates,402.35,32188,Direct-MT,22-05-2026,rejected 2 crates,2,,2026-10-05,2026-05-22,KFA_trades_2026_05.csv,136
+KF12259,2026-05-06,Buy,F1122,Chikkanna Naidu,,Mulbagal,NATI,C,10,Crates,152.47,1525,Mulbagal point,11-May-26,crate deposit,10,,2026-06-05,2026-05-11,KFA_trades_2026_05.csv,25
+KF12175,2026-05-11,PUR,F1032,Venkatesh Shetty,9662633474,Mulbagal,Desi,C,80,Crates,134.6,10768,Srinivaspur point,19-05-2026,cracked,10,,2026-11-05,2026-05-19,KFA_trades_2026_05.csv,170
+KF12461,2026-05-11,SALE,D01,FreshCart (modern trade),,,Local,1st,1600,Crates,342.21,547531,Hosur,11-05-2026,sorted at yard,5%,KA07XXXX,2026-11-05,2026-05-11,KFA_trades_2026_05.csv,178
+KF12214,03-05-2026,PUR,F1108,Nagaraj Naidu,,Bangarpet,Arka Rakshak,C,10,Crates,9.6,1440,Mulbagal point,2026-05-03,rejected 2 crates,10,,2026-05-03,2026-03-05,KFA_trades_2026_05.csv,59
+KF12125,30-05-2026,Buy,F1395,Muniyappa Naidu,9257864118,Shidlaghatta,Saaho,B,40,Crates,295.92,11837,Srinivaspur point,2026-06-04,rain,,,2026-05-30,2026-04-06,KFA_trades_2026_05.csv,54
+KF12282,2-May-26,Purchase,F1108,Nagaraj Naidu,9716836292,Bangarpet,Desi,C,80,Crates,139.58,11167,Kolar yard,2026-05-03,cracked,5%,,2026-05-02,2026-03-05,KFA_trades_2026_05.csv,58
+KF12075,2026-05-09,Purchase,F1185,Nagaraj Swamy,9302407706,Bangarpet,Local,First,150,Crates,358.5,53775,,10/05/26,,2,,2026-09-05,2026-05-10,KFA_trades_2026_05.csv,118
+KF12045,2026-05-09,Buy,F1126,Narayanaswamy Kumar,9558413852,Narasapura,Nati,Sauce,150,Kg,9.25,1387,Mulbagal point,09-05-2026,cracked,,,2026-09-05,2026-05-09,KFA_trades_2026_05.csv,119
+KF12076,2026-05-07,PUR,F1033,Manjunath Gowda,9486799507,Narasapura,Hybrid,First,3000,Kg,375.82,75163,Srinivaspur point,12-05-2026,,5,,2026-07-05,2026-05-12,KFA_trades_2026_05.csv,54
+KF12312,3-May-26,PUR,F1275,Lakshmamma Reddy,9232014017,Shidlaghatta,Desi,Sauce,150,Kg,153.24,1532,,2026-05-03,crate deposit,8 pct,,2026-05-03,2026-03-05,KFA_trades_2026_05.csv,59
+KF12255,1-May-26,Buy,F1063,Anjinappa Gowda,,Srinivaspur,HYBRID,Sauce,200,Crates,158.13,31626,Mulbagal point,2026-05-02,rain,8 pct,,2026-05-01,2026-02-05,KFA_trades_2026_05.csv,85
+KF12132,20/05/26,Purchase,F1384,Gowramma Naidu,9277439549,Kolar Rural,Arka Rakshak,Medium,6,Qtl,18.23,10941,Srinivaspur point,2026-06-01,,5,,2026-05-20,2026-01-06,KFA_trades_2026_05.csv,134
+KF12142,2026-05-12,PUR,F1130,Shivanna K,9627985463,Vemgal,Hybrid,1st,200,Crates,25.55,76642,Kolar yard,13/05/26,cracked,5%,,2026-12-05,2026-05-13,KFA_trades_2026_05.csv,206
+KF11997,2026-05-06,PUR,F1217,Ramappa Gowda,9131741132,Narasapura,NATI,Export,80,Crates,24.51,29406,Mulbagal point,08-05-2026,,5%,,2026-06-05,2026-05-08,KFA_trades_2026_05.csv,28
+KF12331,2026-05-11,Purchase,F1217,Ramappa Gowda,9131741132,Narasapura,Desi,2nd,150,Crates,279.13,41870,Kolar yard,12-05-2026,,0,,2026-11-05,2026-05-12,KFA_trades_2026_05.csv,177
+KF11970,2026-05-09,Purchase,F1016,Gowramma M,9247566427,Bangarpet,Arka Rakshak,Medium,150,Kg,19.88,2983,,14-05-2026,,2,,2026-09-05,2026-05-14,KFA_trades_2026_05.csv,114
+KF11999,2026-05-08,PUR,F1206,Muniyappa Reddy,9561059807,Vemgal,HYBRID,Medium,300,Kg,297.65,5953,Kolar yard,08-05-2026,,,,2026-08-05,2026-05-08,KFA_trades_2026_05.csv,89
+KF12116,2026-05-08,PUR,F1007,Srinivas Gowda,9598085600,Sugatur,Nati,C,80,Crates,9.98,1198,,16-05-2026,sorted at yard,0,,2026-08-05,2026-05-16,KFA_trades_2026_05.csv,81
+KF12286,31/05/26,Buy,F1285,Narayanaswamy M,9667205233,Mulbagal,HYBRID,Medium,100,Crates,263.48,26348,Mulbagal point,2026-06-02,,0,,2026-05-31,2026-02-06,KFA_trades_2026_05.csv,114
+KF12332,2026-05-15,Buy,F1158,Chikkanna Swamy,9886500529,Srinivaspur,Nati,2nd,10,Crates,275.68,2757,Srinivaspur point,12/05/26,rain,2,,2026-05-15,2026-05-12,KFA_trades_2026_05.csv,3
+KF12006,2026-05-10,PUR,F1092,Anjinappa Gowda,9638063884,Malur,Desi,Export,22.5,Qtl,23.37,52580,Kolar yard,10-05-2026,sorted at yard,0,,2026-10-05,2026-05-10,KFA_trades_2026_05.csv,148
+KF12209,22-May-26,Buy,F1162,Ramesh Gowda,,Chintamani,Local,Second,3,Qtl,20.36,6107,Mulbagal point,2026-06-03,rejected 2 crates,8 pct,,2026-05-22,2026-03-06,KFA_trades_2026_05.csv,77
+KF12428,30-May-26,Dispatch,H01,Sauce factory Hosur,,,Arka Rakshak,First,9600,Kg,22.33,214343,Chintamani,2026-06-04,,0,,2026-05-30,2026-04-06,KFA_trades_2026_05.csv,54
+KF12452,25-05-2026,Sale,C01,Hyderabad Bowenpally agent,,,Saaho,2nd,7200,Kg,279.14,133987,Hosur,2026-06-02,crate deposit,5%,KA-07-XXXX,2026-05-25,2026-02-06,KFA_trades_2026_05.csv,108
+KF12865,2026-06-10,Buy,F1057,Ramesh K,,Narasapura,HYBRID,C,100,Crates,159.02,14312,Srinivaspur point,18-Jun-26,rain,0,,2026-10-06,2026-06-18,KFA_trades_2026_06.csv,110
+KF12901,2026-06-08,Purchase,F1012,Anjinappa Kumar,9358464523,Kolar Rural,Desi,Medium,20,Crates,293.92,5878,Mulbagal point,08-06-2026,,8 pct,,2026-08-06,2026-06-08,KFA_trades_2026_06.csv,59
+KF12802,2026-06-09,Purchase,F1063,Anjinappa Gowda,9378159120,Srinivaspur,Hybrid,3rd,15,Qtl,157.02,15702,Srinivaspur point,21-06-2026,sorted at yard,,,2026-09-06,2026-06-21,KFA_trades_2026_06.csv,77
+KF12976,4-Jun-26,PUR,,Muniyappa Gowda,9338940286,Mulbagal,HYBRID,1st,30,Crates,436.45,13093,,2026-06-04,,5%,,2026-06-04,2026-04-06,KFA_trades_2026_06.csv,59
+KF12570,2026-06-21,Buy,F1261,Shivanna M,,Shidlaghatta,Nati,A,40,Crates,25.79,15474,Kolar yard,2026-07-03,rain,5,,2026-06-21,2026-03-07,KFA_trades_2026_06.csv,106
+KF12777,2026-06-12,Buy,,Krishnappa Swamy,9528687986,Bangarpet,Hy,Gola,30,Crates,161.18,4835,Mulbagal point,17-06-2026,rejected 2 crates,10,,2026-12-06,2026-06-17,KFA_trades_2026_06.csv,172
+KF12968,09/06/26,Buy,F1390,Ramappa Swamy,9250391041,Srinivaspur,HYBRID,3rd,150,Crates,174.58,26187,Srinivaspur point,6-Jun-26,rain,,,2026-06-09,2026-06-06,KFA_trades_2026_06.csv,3
+KF12635,2026-06-12,Buy,F1255,Lakshmamma Shetty,9620446365,Vemgal,Nati,Medium,30,Qtl,330.39,66078,Mulbagal point,2026-06-17,rejected 2 crates,0,,2026-12-06,2026-06-17,KFA_trades_2026_06.csv,172
+KF13050,2026-06-11,SALE,H01,Chennai Koyambedu agent,,,Local,First,1200,Crates,456.6,547918,Kolar,12-06-2026,crate deposit,10,,2026-11-06,2026-06-12,KFA_trades_2026_06.csv,147
+KF12589,04/06/26,PUR,F1407,Gowramma Shetty,9746039636,Kolar Rural,1057,B,60,Crates,320.26,19216,Mulbagal point,2026-06-05,cracked,5%,,2026-06-04,2026-05-06,KFA_trades_2026_06.csv,29
+KF12892,2026-06-08,Purchase,F1403,Ramappa Shetty,9582250677,Kolar Rural,NATI,First,30,Crates,403.27,12098,Mulbagal point,10-06-2026,,5%,,2026-08-06,2026-06-10,KFA_trades_2026_06.csv,57
+KF12504,20/06/26,PUR,F1377,Chikkanna K,9345499185,Malur,Hybrid,3rd,900,Kg,169.99,10199,Mulbagal point,17/06/26,rain,5%,,2026-06-20,2026-06-17,KFA_trades_2026_06.csv,3
+KF12780,03/06/26,PUR,F1416,Lakshmamma K,9799860405,Mulbagal,Nati,B,3000,Kg,326.82,65365,,2026-06-03,,8 pct,,2026-06-03,2026-03-06,KFA_trades_2026_06.csv,89
+KF12560,03/06/26,PUR,F1096,Anjinappa Swamy,9224882056,Malur,Hy,First,30,Qtl,442.82,88563,Kolar yard,2026-06-05,cracked,5%,,2026-06-03,2026-05-06,KFA_trades_2026_06.csv,28
+KF12714,2026-06-12,PUR,F1344,Srinivas Gowda,9489625092,Mulbagal,NATI,1st,2250,Kg,436.39,65459,Mulbagal point,15-06-2026,,0,,2026-12-06,2026-06-15,KFA_trades_2026_06.csv,174
+KF13031,24-06-2026,SALE,M01,Chennai Koyambedu agent,,,Desi,2nd,3600,Kg,376.51,90362,Azadpur,2026-07-06,rejected 2 crates,10,,2026-06-24,2026-06-07,KFA_trades_2026_06.csv,17
+KF12578,2026-06-08,PUR,F1349,Ramesh Shetty,9607993197,Narasapura,Hy,First,150,Crates,2870,64601,,11-Jun-26,,2,,2026-08-06,2026-06-11,KFA_trades_2026_06.csv,56
+KF12808,01-06-2026,Purchase,F1288,Venkatesh Swamy,9269274627,Sugatur,HYBRID,Second,80,Crates,2310,27720,Mulbagal point,2026-06-01,crate deposit,,,2026-06-01,2026-01-06,KFA_trades_2026_06.csv,146
+KF12555,2026-06-10,Buy,,Krishnappa Gowda,9643733349,Kolar Rural,Desi,Export,1500,Kg,28.06,42091,,12/06/26,sorted at yard,2,,2026-10-06,2026-06-12,KFA_trades_2026_06.csv,116
+KF12973,4-Jun-26,Purchase,F1022,Anjinappa M,9509179986,Bangarpet,HYBRID,2nd,80,Crates,21.51,25806,Srinivaspur point,2026-06-04,sorted at yard,8 pct,,2026-06-04,2026-04-06,KFA_trades_2026_06.csv,59
+KF12731,2026-06-12,Buy,F1363,Lakshmamma Gowda,,Mulbagal,Local,Export,300,Kg,412.78,8256,Mulbagal point,14/06/26,,10,,2026-12-06,2026-06-14,KFA_trades_2026_06.csv,175
+KF12875,2026-06-10,PUR,F1132,Narayanaswamy M,9750248916,Bangarpet,1057,C,80,Crates,10.37,12449,,11-06-2026,crate deposit,,,2026-10-06,2026-06-11,KFA_trades_2026_06.csv,117
+KF13015,02-06-2026,Sale,C01,Sri Balaji Trader,,,Hybrid,Medium,640,Crates,358.11,229189,Hosur,2026-06-02,rain,10,,2026-06-02,2026-02-06,KFA_trades_2026_06.csv,116
+KF13048,04-06-2026,Sale,C01,Hyderabad Bowenpally agent,,,Desi,Export,320,Crates,394.45,126224,Azadpur,2026-06-04,cracked,8 pct,,2026-06-04,2026-04-06,KFA_trades_2026_06.csv,59
+KF12489,2026-06-09,Buy,F1393,Manjunath Shetty,,Bangarpet,Arka Rakshak,C,80,Crates,167.59,13407,Srinivaspur point,12-Jun-26,,5,,2026-09-06,2026-06-12,KFA_trades_2026_06.csv,86
+KF12659,04/06/26,Purchase,F1192,Muniyappa Swamy,,Mulbagal,NATI,B,80,Crates,21.39,25672,Kolar yard,1-Jun-26,rain,5,,2026-06-04,2026-06-01,KFA_trades_2026_06.csv,3
+KF12522,2026-06-07,PUR,F1025,Muniyappa Kumar,9869656035,Malur,Nati,2nd,20,Crates,343.48,6870,Mulbagal point,08/06/26,cracked,8 pct,,2026-07-06,2026-06-08,KFA_trades_2026_06.csv,28
+KF12657,13/06/26,Purchase,F1141,Venkatesh Shetty,9673822432,Chintamani,NATI,A,900,Kg,443.38,26603,Mulbagal point,10/06/26,rejected 2 crates,,,2026-06-13,2026-06-10,KFA_trades_2026_06.csv,3
+KF13026,2026-06-08,Dispatch,K01,FreshCart (modern trade),,,Arka Rakshak,Gola,80,Crates,12.2,14644,Hosur,13/06/26,,0,,2026-08-06,2026-06-13,KFA_trades_2026_06.csv,54
+KF12877,26-Jun-26,PUR,F1041,Anjinappa Swamy,,Shidlaghatta,HYBRID,3rd,150,Crates,154.23,23135,Kolar yard,2026-07-04,cracked,8 pct,,2026-06-26,2026-04-07,KFA_trades_2026_06.csv,80
+KF12679,2026-06-12,Buy,F1248,Srinivas K,9834338449,Bangarpet,NATI,First,20,Crates,26.54,7963,Mulbagal point,14-06-2026,cracked,5,,2026-12-06,2026-06-14,KFA_trades_2026_06.csv,175
+KF12704,2026-06-09,Buy,F1098,Chikkanna Gowda,9454600780,Srinivaspur,Local,1st,3,Qtl,26.8,8040,,10-Jun-26,,0,,2026-09-06,2026-06-10,KFA_trades_2026_06.csv,88
+KF12722,3-Jun-26,PUR,F1361,Srinivas K,9348851649,Chintamani,1057,B,300,Kg,339.86,6797,,2026-06-04,sorted at yard,,,2026-06-03,2026-04-06,KFA_trades_2026_06.csv,58
+KF12493,28-06-2026,PUR,F1303,Srinivas Shetty,9544705674,Kolar Rural,Local,2nd,1200,Kg,350.51,280410,Mulbagal point,2026-07-01,,,,2026-06-28,2026-01-07,KFA_trades_2026_06.csv,172
+KF12678,2026-06-11,PUR,F1245,Gowramma Shetty,9997123420,Malur,Arka Rakshak,Medium,100,Crates,293.8,29380,,2026-06-23,sorted at yard,,,2026-11-06,2026-06-23,KFA_trades_2026_06.csv,136
+KF13088,2026-06-11,Sale,S01,FreshCart (modern trade),,,Hy,Second,7200,Kg,330.32,158554,Chintamani,12-06-2026,rejected 2 crates,0,,2026-11-06,2026-06-12,KFA_trades_2026_06.csv,147
+KF13056,2026-06-12,Dispatch,K01,Kolar APMC - Sri Balaji Traders,,,Local,Sauce,180,Qtl,12.36,222524,KOLAR,12/06/26,,0,,2026-12-06,2026-06-12,KFA_trades_2026_06.csv,177
+KF12655,2026-06-07,PUR,F1101,Ramesh Reddy,9139874295,Shidlaghatta,Arka Rakshak,3rd,150,Crates,168.43,25264,,12-06-2026,,,,2026-07-06,2026-06-12,KFA_trades_2026_06.csv,24
+KF12979,2026-06-10,PUR,F1209,Narayanaswamy Swamy,9925461880,Shidlaghatta,Hy,C,1500,Kg,161.76,16176,Kolar yard,11-06-2026,rain,2,,2026-10-06,2026-06-11,KFA_trades_2026_06.csv,117
+KF12890,28-06-2026,PUR,F1081,Ramesh Reddy,,Shidlaghatta,1057,Second,40,Crates,321.67,12867,Kolar yard,2026-07-06,cracked,,,2026-06-28,2026-06-07,KFA_trades_2026_06.csv,21
+KF12893,2026-06-11,Buy,F1378,Anjinappa M,9709603547,Shidlaghatta,HYBRID,Sauce,200,Crates,164.54,32909,Mulbagal point,12-Jun-26,rejected 2 crates,0,,2026-11-06,2026-06-12,KFA_trades_2026_06.csv,147
+KF13168,03-07-2026,Purchase,F1224,Srinivas Shetty,9413153497,Srinivaspur,HYBRID,Export,40,Crates,447.3,17892,Srinivaspur point,2026-07-04,,5%,,2026-07-03,2026-04-07,KFA_trades_2026_07.csv,87
+KF13414,24/07/26,Buy,F1030,Gowramma Gowda,9122607956,Sugatur,1057,2nd,20,Crates,24.7,7409,Srinivaspur point,2026-08-05,sorted at yard,5,,2026-07-24,2026-05-08,KFA_trades_2026_07.csv,77
+KF13104,2026-07-08,Purchase,F1282,Gowramma Reddy,9788328467,Malur,HYBRID,C,20,Crates,197.77,3955,Srinivaspur point,08-07-2026,rain,2,,2026-08-07,2026-07-08,KFA_trades_2026_07.csv,30
+KF13700,2026-07-11,Dispatch,S01,Sauce factory Hosur,,,Arka Rakshak,First,2400,Kg,31.95,76674,Chintamani,13-07-2026,crate deposit,5,KA07XXXX,2026-11-07,2026-07-13,KFA_trades_2026_07.csv,117
+KF13224,2026-07-31,Purchase,F1307,Lakshmamma Naidu,,Srinivaspur,Local,Export,60,Crates,420.98,25259,Mulbagal point,2026-08-05,cracked,5,,2026-07-31,2026-05-08,KFA_trades_2026_07.csv,84
+KF13583,03/07/26,PUR,F1170,Srinivas Naidu,9820536959,Bangarpet,Local,2nd,100,Crates,22.36,33544,,2026-07-03,,8 pct,,2026-07-03,2026-03-07,KFA_trades_2026_07.csv,118
+KF13593,2026-07-08,Purchase,F1294,Srinivas K,9561693104,Vemgal,Local,2nd,10,Crates,23.51,3527,Mulbagal point,16-07-2026,rain,10,,2026-08-07,2026-07-16,KFA_trades_2026_07.csv,22
+KF13586,2026-07-12,PUR,F1064,Krishnappa Reddy,,Sugatur,Nati,2nd,80,Crates,323.53,25883,Mulbagal point,12-07-2026,rain,,,2026-12-07,2026-07-12,KFA_trades_2026_07.csv,148
+KF13309,6-Jul-26,Buy,F1007,Srinivas Gowda,9598085600,Sugatur,Saaho,First,3000,Kg,31.14,93412,Kolar yard,2026-07-06,rejected 2 crates,0,,2026-07-06,2026-06-07,KFA_trades_2026_07.csv,29
+KF13370,2026-07-10,Buy,,Shivanna Swamy,9398465686,Narasapura,Desi,A,40,Crates,418.21,16728,Srinivaspur point,11/07/26,rejected 2 crates,,,2026-10-07,2026-07-11,KFA_trades_2026_07.csv,88
+KF13238,20-07-2026,Purchase,F1048,Chikkanna Kumar,9430811824,Narasapura,NATI,Sauce,30,Crates,12.52,5632,Mulbagal point,2026-08-01,sorted at yard,5,,2026-07-20,2026-01-08,KFA_trades_2026_07.csv,193
+KF13264,31-Jul-26,Buy,F1337,Chikkanna Gowda,9147776043,Narasapura,Nati,Export,10,Crates,456.1,4561,,2026-08-03,,2,,2026-07-31,2026-03-08,KFA_trades_2026_07.csv,145
+KF13495,4-Jul-26,PUR,F1223,Nagaraj Kumar,9257269094,Kolar Rural,Local,A,200,Crates,430.68,86137,Kolar yard,2026-07-05,cracked,0,,2026-07-04,2026-05-07,KFA_trades_2026_07.csv,58
+KF13378,2026-07-11,Buy,F1399,Nagaraj Kumar,9311971853,Narasapura,Nati,Medium,10,Crates,22.32,3348,,13-07-2026,sorted at yard,,,2026-11-07,2026-07-13,KFA_trades_2026_07.csv,117
+KF13739,2026-07-31,Sale,M01,Chennai Koyambedu agent,,,Desi,First,1200,Crates,28.54,513747,Hosur,2026-08-01,,5%,,2026-07-31,2026-01-08,KFA_trades_2026_07.csv,204
+KF13375,2026-07-29,PUR,F1236,Anjinappa M,,Srinivaspur,1057,3rd,100,Crates,1140,17046,,26-Jul-26,,,,2026-07-29,2026-07-26,KFA_trades_2026_07.csv,3
+KF13342,2026-07-10,Buy,F1008,Chikkanna Reddy,,Kolar Rural,Desi,Export,20,Crates,30.22,9067,Mulbagal point,2026-07-22,cracked,5,,2026-10-07,2026-07-22,KFA_trades_2026_07.csv,77
+KF13180,28/07/26,PUR,F1319,Shivanna K,,Malur,Hybrid,Medium,30,Crates,24.92,11212,Mulbagal point,2026-08-02,sorted at yard,8 pct,,2026-07-28,2026-02-08,KFA_trades_2026_07.csv,170
+KF13160,2026-07-10,PUR,F1113,Muniyappa Shetty,9987685867,Bangarpet,1057,Export,150,Crates,27.27,61368,Mulbagal point,22-07-2026,sorted at yard,8 pct,,2026-10-07,2026-07-22,KFA_trades_2026_07.csv,77
+KF13711,2026-07-12,SALE,K01,Chennai Koyambedu agent,,,1057,C,24000,Kg,175.29,280456,Hosur,24-07-2026,,,,2026-12-07,2026-07-24,KFA_trades_2026_07.csv,136
+KF13426,2026-07-09,PUR,F1031,Krishnappa Gowda,9158011413,Mulbagal,NATI,1st,12,Qtl,450.22,36017,Mulbagal point,11-07-2026,sorted at yard,2,,2026-09-07,2026-07-11,KFA_trades_2026_07.csv,58
+KF13228,06-07-2026,Purchase,F1404,Shivanna Shetty,9687644374,Srinivaspur,1057,B,6,Qtl,313.49,12539,Mulbagal point,2026-07-06,sorted at yard,2,,2026-07-06,2026-06-07,KFA_trades_2026_07.csv,29
+KF13287,2026-07-08,PUR,F1072,Gowramma Shetty,,Sugatur,Hy,Export,40,Crates,411.97,16479,Kolar yard,9-Jul-26,cracked,,,2026-08-07,2026-07-09,KFA_trades_2026_07.csv,29
+KF13637,2026-07-24,Purchase,F1405,Muniyappa Kumar,9104865795,Sugatur,Saaho,A,150,Kg,421.96,4220,Kolar yard,2026-08-01,cracked,,,2026-07-24,2026-01-08,KFA_trades_2026_07.csv,197
+KF13558,26-07-2026,PUR,F1358,Krishnappa Reddy,9530930914,Srinivaspur,Desi,Gola,80,Crates,10.85,13014,Kolar yard,2026-08-07,cracked,,,2026-07-26,2026-07-08,KFA_trades_2026_07.csv,18
+KF13628,2026-07-11,Purchase,F1125,Gowramma Gowda,9115932441,Shidlaghatta,Hy,Gola,150,Crates,1180,26590,,2026-07-19,,8 pct,,2026-11-07,2026-07-19,KFA_trades_2026_07.csv,111
+KF13113,2026-07-09,Buy,F1282,Gowramma Reddy,9788328467,Malur,Local,Gola,80,Crates,170.58,13646,Kolar yard,21-07-2026,rain,8 pct,,2026-09-07,2026-07-21,KFA_trades_2026_07.csv,48
+KF13269,2026-07-30,Buy,F1100,Chikkanna Kumar,9885472199,Narasapura,Local,First,40,Crates,448.3,17932,Kolar yard,2026-08-01,crate deposit,10,,2026-07-30,2026-01-08,KFA_trades_2026_07.csv,203
+KF13647,2026-07-08,Dispatch,H01,FreshCart (modern trade),,,Desi,First,9600,Kg,487.03,311697,Kolar APMC,13/07/26,,,KA07XXXX,2026-08-07,2026-07-13,KFA_trades_2026_07.csv,25
+KF13591,2026-07-08,PUR,F1320,Ramappa Gowda,,Shidlaghatta,Desi,C,150,Crates,1320,29641,Mulbagal point,09-07-2026,crate deposit,5%,,2026-08-07,2026-07-09,KFA_trades_2026_07.csv,29
+KF13497,2026-07-09,Buy,F1152,Lakshmamma M,,Mulbagal,NATI,A,10,Crates,437.4,4374,Kolar yard,11-07-2026,cracked,,,2026-09-07,2026-07-11,KFA_trades_2026_07.csv,58
+KF13205,2026-07-09,PUR,F1028,Nagaraj Swamy,9897995095,Shidlaghatta,Saaho,3rd,30,Crates,165.27,4958,,17-Jul-26,rain,2,,2026-09-07,2026-07-17,KFA_trades_2026_07.csv,52
+KF13369,2026-07-10,Purchase,F1012,Anjinappa Kumar,9358464523,Kolar Rural,Nati,Medium,900,Kg,21.54,19390,Kolar yard,22-07-2026,,,,2026-10-07,2026-07-22,KFA_trades_2026_07.csv,77
+KF13405,16-07-2026,PUR,F1399,Nagaraj Kumar,9311971853,Narasapura,Desi,2nd,9,Qtl,20.75,18677,Srinivaspur point,13/07/26,,,,2026-07-16,2026-07-13,KFA_trades_2026_07.csv,3
+KF13239,21-Jul-26,Purchase,F1138,Krishnappa Gowda,9689470972,Chintamani,Saaho,First,10,Crates,2760,4143,Kolar yard,2026-08-02,crate deposit,10,,2026-07-21,2026-02-08,KFA_trades_2026_07.csv,163
+KF13313,01/07/26,Purchase,F1128,Ramappa M,,Vemgal,Saaho,A,150,Crates,417.25,62587,,2026-07-04,rejected 2 crates,5%,,2026-07-01,2026-04-07,KFA_trades_2026_07.csv,85
+KF14014,06-08-2026,PUR,F1038,Venkatesh Swamy,9816901359,Mulbagal,NATI,A,1500,Kg,380.75,38075,Mulbagal point,2026-08-07,,,,2026-08-06,2026-07-08,KFA_trades_2026_08.csv,29
+KF13829,31-08-2026,Buy,,Ramesh Kumar,9104521439,Chintamani,Hybrid,First,450,Kg,410.25,12307,,28-08-2026,,2,,2026-08-31,2026-08-28,KFA_trades_2026_08.csv,3
+KF14231,31-08-2026,Purchase,F1346,Venkatesh K,9627513306,Narasapura,Hybrid,B,12,Qtl,324.01,25921,Kolar yard,2026-09-01,rain,5,,2026-08-31,2026-01-09,KFA_trades_2026_08.csv,234
+KF14123,26-08-2026,PUR,F1237,Ramappa Swamy,9193203957,Malur,Nati,Second,40,Crates,342.08,13683,Mulbagal point,2026-09-07,cracked,5%,,2026-08-26,2026-07-09,KFA_trades_2026_08.csv,48
+KF14030,02/08/26,PUR,,Anjinappa K,9983652375,Malur,1057,2nd,80,Crates,324.51,25961,Srinivaspur point,2026-08-03,,8 pct,,2026-08-02,2026-03-08,KFA_trades_2026_08.csv,147
+KF14208,2026-08-09,PUR,F1198,Manjunath Gowda,,Sugatur,HYBRID,Sauce,100,Crates,10.83,16239,Mulbagal point,17-08-2026,,5,,2026-09-08,2026-08-17,KFA_trades_2026_08.csv,22
+KF14265,2026-08-09,SALE,C01,Sri Balaji Trader,,,Nati,C,320,Crates,193.26,61842,Direct-MT,14-Aug-26,rejected 2 crates,,KA07XXXX,2026-09-08,2026-08-14,KFA_trades_2026_08.csv,25
+KF13787,31-08-2026,PUR,F1117,Venkatesh Reddy,9195333753,Narasapura,Desi,C,10,Crates,173.84,1738,Kolar yard,28-08-2026,cracked,5,,2026-08-31,2026-08-28,KFA_trades_2026_08.csv,3
+KF13798,2026-08-12,Buy,F1058,Ramappa Naidu,9344400019,Srinivaspur,Hybrid,Export,3000,Kg,428.24,85648,Kolar yard,12-Aug-26,cracked,8 pct,,2026-12-08,2026-08-12,KFA_trades_2026_08.csv,118
+KF14272,22-Aug-26,Sale,C01,Sauce factory Hosur,,,Local,Export,160,Crates,465.55,74488,Direct-MT,2026-09-03,,5%,KA-07-XXXX,2026-08-22,2026-03-09,KFA_trades_2026_08.csv,166
+KF14132,2026-08-11,Purchase,F1130,Shivanna K,9627985463,Vemgal,Hy,Sauce,150,Crates,179.85,2698,Mulbagal point,11-Aug-26,,5,,2026-11-08,2026-08-11,KFA_trades_2026_08.csv,89
+KF14225,27/08/26,PUR,F1173,Gowramma Kumar,,Vemgal,Desi,A,10,Crates,419.21,4192,,2026-09-01,rain,,,2026-08-27,2026-01-09,KFA_trades_2026_08.csv,230
+KF13912,07-08-2026,Purchase,,Krishnappa Shetty,9192049474,Malur,Local,Gola,1200,Kg,11.84,14208,,2026-08-07,,,,2026-08-07,2026-07-08,KFA_trades_2026_08.csv,30
+KF13826,06-08-2026,Buy,F1032,Venkatesh Shetty,9662633474,Mulbagal,1057,2nd,40,Crates,19.99,11997,Srinivaspur point,2026-08-07,,,,2026-08-06,2026-07-08,KFA_trades_2026_08.csv,29
+KF13885,31-08-2026,Buy,F1267,Shivanna Naidu,9752548342,Vemgal,NATI,3rd,30,Crates,182.68,5480,,2026-09-03,,10,,2026-08-31,2026-03-09,KFA_trades_2026_08.csv,175
+KF14365,2026-08-09,Dispatch,M01,Sri Balaji Trader,,,Desi,Gola,160,Crates,11.31,27139,Kolar,10-08-2026,,10,KA-07-XXXX,2026-09-08,2026-08-10,KFA_trades_2026_08.csv,29
+KF13994,27/08/26,Buy,F1342,Ramesh Gowda,,Chintamani,Saaho,2nd,100,Crates,355.59,35559,Mulbagal point,2026-09-01,rain,,,2026-08-27,2026-01-09,KFA_trades_2026_08.csv,230
+KF13937,23-08-2026,Purchase,F1245,Gowramma Shetty,9997123420,Malur,Local,Export,1200,Kg,376.56,30124,Mulbagal point,20-Aug-26,crate deposit,,,2026-08-23,2026-08-20,KFA_trades_2026_08.csv,3
+KF13984,2026-08-11,PUR,F1020,Manjunath Kumar,9905255861,Mulbagal,Hybrid,Gola,40,Crates,11.23,6740,Mulbagal point,2026-08-13,,,,2026-11-08,2026-08-13,KFA_trades_2026_08.csv,87
+KF13766,2026-08-12,Buy,F1287,Narayanaswamy Gowda,9672169042,Chintamani,Nati,1st,1.5,Qtl,413.24,4132,,24-08-2026,rain,,,2026-12-08,2026-08-24,KFA_trades_2026_08.csv,106
+KF13939,31/08/26,Purchase,F1139,Shivanna Gowda,9663539197,Kolar Rural,1057,A,40,Crates,375.16,15007,Mulbagal point,2026-09-03,crate deposit,,,2026-08-31,2026-03-09,KFA_trades_2026_08.csv,175
+KF13924,06/08/26,Buy,F1198,Manjunath Gowda,,Sugatur,Nati,1st,10,Crates,28.35,4253,Srinivaspur point,2026-08-06,rain,5%,,2026-08-06,2026-06-08,KFA_trades_2026_08.csv,59
+KF13777,2026-08-11,PUR,F1066,Gowramma Reddy,9588764205,Mulbagal,Hybrid,Export,150,Crates,409.27,61390,Mulbagal point,16-08-2026,,,,2026-11-08,2026-08-16,KFA_trades_2026_08.csv,84
+KF14269,30/08/26,SALE,S01,Sri Balaji Trader,,,NATI,3rd,24000,Kg,193.31,3092910,Chintamani,2026-09-07,,,,2026-08-30,2026-07-09,KFA_trades_2026_08.csv,52
+KF13822,13-08-2026,Purchase,F1098,Chikkanna Gowda,9454600780,Srinivaspur,HYBRID,B,150,Crates,22.28,50133,Srinivaspur point,10-08-2026,rain,10,,2026-08-13,2026-08-10,KFA_trades_2026_08.csv,3
+KF13931,21-08-2026,PUR,F1373,Chikkanna Kumar,,Kolar Rural,Saaho,A,100,Crates,27.29,40933,Mulbagal point,2026-09-02,,5,,2026-08-21,2026-02-09,KFA_trades_2026_08.csv,193
+KF13797,2026-08-10,Buy,F1185,Nagaraj Swamy,9302407706,Bangarpet,Local,Sauce,300,Kg,159.79,3196,,10-Aug-26,crate deposit,,,2026-10-08,2026-08-10,KFA_trades_2026_08.csv,59
+KF14308,2026-08-11,Dispatch,M01,Chennai Koyambedu agent,,,NATI,A,160,Crates,447.45,71592,Azadpur,14-Aug-26,rain,,KA07XXXX,2026-11-08,2026-08-14,KFA_trades_2026_08.csv,86
+KF14152,30-08-2026,PUR,F1197,Anjinappa K,9384751824,Chintamani,Local,Second,80,Crates,300.55,24044,Mulbagal point,2026-09-04,,2,,2026-08-30,2026-04-09,KFA_trades_2026_08.csv,143
+KF13880,30-Aug-26,Purchase,F1211,Narayanaswamy Swamy,9682576617,Kolar Rural,HYBRID,B,80,Crates,293.32,23466,Mulbagal point,2026-09-01,,,,2026-08-30,2026-01-09,KFA_trades_2026_08.csv,233
+KF14070,2026-08-10,Purchase,F1408,Anjinappa Gowda,9198995944,Malur,Desi,A,80,Crates,28.82,34584,Kolar yard,12/08/26,crate deposit,10,,2026-10-08,2026-08-12,KFA_trades_2026_08.csv,57
+KF13819,27-Aug-26,Buy,F1151,Ramappa Kumar,,Malur,NATI,Gola,150,Crates,157.74,23660,,2026-08-24,rejected 2 crates,5%,,2026-08-27,2026-08-24,KFA_trades_2026_08.csv,3
+KF13922,2026-08-12,PUR,F1025,Muniyappa Kumar,9869656035,Malur,1057,Sauce,150,Crates,180.51,27076,Mulbagal point,13/08/26,crate deposit,0,,2026-12-08,2026-08-13,KFA_trades_2026_08.csv,117
+KF14080,2026-08-31,Purchase,F1150,Narayanaswamy K,9658518416,Mulbagal,Hybrid,Export,100,Crates,449.82,44982,Srinivaspur point,2026-09-01,rain,8 pct,,2026-08-31,2026-01-09,KFA_trades_2026_08.csv,234
+KF13958,2026-08-27,Buy,F1200,Shivanna Reddy,9836587193,Malur,Saaho,Gola,80,Crates,154.34,12347,,24-08-2026,,8 pct,,2026-08-27,2026-08-24,KFA_trades_2026_08.csv,3
+KF13925,01/08/26,Purchase,F1218,Manjunath K,9929152108,Narasapura,Local,3rd,1500,Kg,166.46,166460,,2026-08-02,cracked,8 pct,,2026-08-01,2026-02-08,KFA_trades_2026_08.csv,174
+KF14356,31/08/26,Dispatch,K01,Kolar APMC - Sri Balaji Traders,,,Nati,3rd,1600,Crates,198.25,317206,Chintamani,2026-09-05,,2,KA-07-XXXX,2026-08-31,2026-05-09,KFA_trades_2026_08.csv,114
+KF13852,26-08-2026,Buy,F1341,Nagaraj Shetty,9821986263,Kolar Rural,Desi,A,80,Crates,28.22,33860,,2026-09-03,rejected 2 crates,5%,,2026-08-26,2026-03-09,KFA_trades_2026_08.csv,170
+KF14322,3-Aug-26,Sale,H01,FreshCart (modern trade),,,NATI,Second,480,Crates,21.34,1536520,Kolar,2026-08-04,rain,8 pct,,2026-08-03,2026-04-08,KFA_trades_2026_08.csv,117
+KF14216,03-08-2026,Purchase,F1373,Chikkanna Kumar,9696531151,Kolar Rural,Hy,Sauce,10,Crates,173.81,1738,Mulbagal point,2026-08-03,,5,,2026-08-03,2026-03-08,KFA_trades_2026_08.csv,148
+KF14643,2026-09-12,Buy,F1341,Nagaraj Shetty,9821986263,Kolar Rural,NATI,Medium,60,Crates,19.35,17416,,17-09-2026,rain,,,2026-12-09,2026-09-17,KFA_trades_2026_09.csv,83
+KF14375,2026-09-10,Purchase,F1310,Narayanaswamy Swamy,9443028722,Shidlaghatta,HYBRID,A,20,Crates,356.01,7120,Mulbagal point,2026-09-13,,,,2026-10-09,2026-09-13,KFA_trades_2026_09.csv,26
+KF14877,28-09-2026,PUR,,Srinivas Swamy,9111458781,Vemgal,Desi,Sauce,80,Crates,9.86,11833,,2026-10-03,,2,,2026-09-28,2026-03-10,KFA_trades_2026_09.csv,202
+KF14671,2026-09-11,PUR,F1326,Srinivas Kumar,9702458178,Malur,Arka Rakshak,2nd,150,Kg,18.98,3131,Mulbagal point,12-Sep-26,rejected 2 crates,,,2026-11-09,2026-09-12,KFA_trades_2026_09.csv,58
+KF14870,04-09-2026,PUR,,Srinivas Swamy,9199889753,Mulbagal,NATI,A,80,Crates,23.21,27847,Mulbagal point,2026-09-04,crate deposit,,,2026-09-04,2026-04-09,KFA_trades_2026_09.csv,148
+KF14706,5-Sep-26,PUR,F1278,Ramesh Naidu,9122710725,Bangarpet,Desi,1st,3000,Kg,22.76,68280,Kolar yard,2026-09-06,,5%,,2026-09-05,2026-06-09,KFA_trades_2026_09.csv,88
+KF14813,2026-09-11,Purchase,F1152,Lakshmamma M,9533569906,Mulbagal,NATI,Gola,100,Crates,144.81,14481,Kolar yard,12/09/26,sorted at yard,2,,2026-11-09,2026-09-12,KFA_trades_2026_09.csv,58
+KF14444,26/09/26,Buy,F1288,Venkatesh Swamy,9269274627,Sugatur,NATI,3rd,40,Crates,9.01,5404,Mulbagal point,2026-10-01,crate deposit,8 pct,,2026-09-26,2026-01-10,KFA_trades_2026_09.csv,259
+KF14936,03/09/26,SALE,K01,FreshCart (modern trade),,,NATI,2nd,480,Crates,311.59,149564,Kolar,2026-09-05,crate deposit,,,2026-09-03,2026-05-09,KFA_trades_2026_09.csv,117
+KF14700,23-Sep-26,Buy,F1108,Nagaraj Naidu,9716836292,Bangarpet,Hy,Export,10,Crates,22.43,3364,Kolar yard,2026-10-01,cracked,2,,2026-09-23,2026-01-10,KFA_trades_2026_09.csv,256
+KF14655,2026-09-10,PUR,F1405,Muniyappa Kumar,,Sugatur,Nati,Medium,150,Crates,17.76,39960,,18-Sep-26,,,,2026-10-09,2026-09-18,KFA_trades_2026_09.csv,21
+KF14777,03-09-2026,Purchase,F1156,Lakshmamma Shetty,9201071144,Bangarpet,Desi,B,20,Crates,19.76,5927,Kolar yard,2026-09-03,,,,2026-09-03,2026-03-09,KFA_trades_2026_09.csv,178
+KF15014,21-09-2026,Sale,H01,FreshCart (modern trade),,,Desi,B,640,Crates,18.75,180007,Chintamani,2026-09-18,cracked,,KA07XXXX,2026-09-21,2026-09-18,KFA_trades_2026_09.csv,3
+KF14588,22-Sep-26,PUR,F1379,Manjunath M,9445565062,Malur,Hybrid,A,40,Crates,329.99,13200,Mulbagal point,2026-09-19,,5%,,2026-09-22,2026-09-19,KFA_trades_2026_09.csv,3
+KF14745,2026-09-10,Purchase,F1333,Nagaraj Gowda,9789518646,Sugatur,Local,A,30,Crates,345.22,10357,Mulbagal point,13-09-2026,,10,,2026-10-09,2026-09-13,KFA_trades_2026_09.csv,26
+KF14957,30-09-2026,SALE,H01,Delhi Azadpur - Malik & Co,,,Hy,2nd,4800,Kg,19.18,92056,KOLAR,2026-10-02,sorted at yard,10,KA07XXXX,2026-09-30,2026-02-10,KFA_trades_2026_09.csv,232
+KF14956,2-Sep-26,Dispatch,M01,Sauce factory Hosur,,,Nati,Gola,640,Crates,10.86,104260,Azadpur,1-Sep-26,,5,,2026-09-02,2026-09-01,KFA_trades_2026_09.csv,1
+KF14582,20-Sep-26,PUR,F1016,Gowramma M,9247566427,Bangarpet,Nati,Sauce,450,Kg,10.18,45830,Kolar yard,2026-10-02,rain,8 pct,,2026-09-20,2026-02-10,KFA_trades_2026_09.csv,222
+KF14468,02/09/26,PUR,F1348,Venkatesh M,9721243035,Shidlaghatta,Desi,2nd,150,Kg,291.57,2916,Mulbagal point,2026-09-03,rain,0,,2026-09-02,2026-03-09,KFA_trades_2026_09.csv,177
+KF14913,2026-09-12,Buy,F1080,Muniyappa M,9770698357,Narasapura,Saaho,1st,80,Crates,375.05,30004,Srinivaspur point,20-Sep-26,cracked,0,,2026-12-09,2026-09-20,KFA_trades_2026_09.csv,80
+KF14917,27-09-2026,PUR,F1138,Krishnappa Gowda,9689470972,Chintamani,Saaho,A,80,Crates,356.86,28549,,2026-10-09,cracked,8 pct,,2026-09-27,2026-09-10,KFA_trades_2026_09.csv,17
+KF14967,27/09/26,Sale,C01,Delhi Azadpur - Malik & Co,,,Hy,2nd,160,Crates,1990,47870,KOLAR,2026-10-05,crate deposit,8 pct,KA07XXXX,2026-09-27,2026-05-10,KFA_trades_2026_09.csv,140
+KF14431,03-09-2026,Purchase,F1219,Venkatesh M,9830123998,Srinivaspur,Saaho,1st,80,Crates,376.7,30136,Srinivaspur point,2026-09-08,cracked,2,,2026-09-03,2026-08-09,KFA_trades_2026_09.csv,25
+KF14491,2026-09-19,PUR,F1049,Gowramma K,9813714539,Mulbagal,Hy,Sauce,10,Crates,9.62,1444,,2026-10-01,rain,,,2026-09-19,2026-01-10,KFA_trades_2026_09.csv,252
+KF15033,30-09-2026,Sale,C01,Sauce factory Hosur,,,Nati,Medium,160,Crates,19.8,47527,Kolar,2026-10-03,,10,KA-07-XXXX,2026-09-30,2026-03-10,KFA_trades_2026_09.csv,204
+KF14675,2026-09-09,Buy,F1286,Gowramma M,,Mulbagal,Arka Rakshak,C,80,Crates,1000,11989,,06-09-2026,cracked,2,,2026-09-09,2026-09-06,KFA_trades_2026_09.csv,3
+KF14456,05/09/26,Purchase,F1210,Ramesh Reddy,,Shidlaghatta,Arka Rakshak,2nd,22.5,Qtl,252.44,37867,Srinivaspur point,2026-09-06,sorted at yard,,,2026-09-05,2026-06-09,KFA_trades_2026_09.csv,88
+KF14661,03/09/26,Purchase,F1358,Krishnappa Reddy,9530930914,Srinivaspur,Saaho,C,40,Crates,131.89,5275,,2026-09-03,rejected 2 crates,5,,2026-09-03,2026-03-09,KFA_trades_2026_09.csv,178
+KF14695,13-Sep-26,Buy,F1075,Manjunath Kumar,9990052507,Chintamani,Hy,Gola,2250,Kg,136.52,20477,Mulbagal point,10-Sep-26,rain,5,,2026-09-13,2026-09-10,KFA_trades_2026_09.csv,3
+KF14933,06/09/26,Sale,D01,Hyderabad Bowenpally agent,,,NATI,First,240,Crates,406.07,97457,Azadpur,2026-09-07,,2,,2026-09-06,2026-07-09,KFA_trades_2026_09.csv,59
+KF14481,05/09/26,Buy,,Narayanaswamy Gowda,9671792931,Narasapura,Nati,1st,30,Crates,362.92,10887,,2026-09-06,cracked,0,,2026-09-05,2026-06-09,KFA_trades_2026_09.csv,88
+KF14710,30-09-2026,Buy,F1403,Ramappa Shetty,,Kolar Rural,Hybrid,2nd,10,Crates,252.72,2527,,2026-10-05,crate deposit,10,,2026-09-30,2026-05-10,KFA_trades_2026_09.csv,143
+KF14521,4-Sep-26,Buy,F1097,Venkatesh M,9172799621,Srinivaspur,Hybrid,1st,60,Crates,2440,21933,Mulbagal point,2026-09-05,rejected 2 crates,10,,2026-09-04,2026-05-09,KFA_trades_2026_09.csv,118
+KF14578,2026-09-24,Buy,F1406,Manjunath K,9870258876,Sugatur,Hy,2nd,10,Crates,255.97,2560,Srinivaspur point,2026-10-02,sorted at yard,0,,2026-09-24,2026-02-10,KFA_trades_2026_09.csv,226
+KF14630,03/09/26,PUR,F1390,Ramappa Swamy,9250391041,Srinivaspur,Local,Gola,100,Crates,9.05,13578,Kolar yard,2026-09-04,rain,10,,2026-09-03,2026-04-09,KFA_trades_2026_09.csv,147
+KF14819,2026-09-11,Buy,F1388,Gowramma Reddy,9491787846,Mulbagal,Desi,Export,100,Crates,21.39,32081,Kolar yard,13-Sep-26,rain,,,2026-11-09,2026-09-13,KFA_trades_2026_09.csv,57
+KF15023,2026-09-12,SALE,D01,Delhi Azadpur - Malik & Co,,,Desi,A,640,Crates,23.36,224300,Direct-MT,12-Sep-26,rejected 2 crates,10,,2026-12-09,2026-09-12,KFA_trades_2026_09.csv,88
+KF14851,04-09-2026,Buy,F1369,Muniyappa Reddy,9890154807,Shidlaghatta,Saaho,Gola,40,Crates,139.45,5578,Kolar yard,2026-09-06,,5%,,2026-09-04,2026-06-09,KFA_trades_2026_09.csv,87
+KF14631,2026-09-11,Buy,F1294,Srinivas K,9561693104,Vemgal,Local,First,20,Crates,21.5,6451,Mulbagal point,16/09/26,sorted at yard,,,2026-11-09,2026-09-16,KFA_trades_2026_09.csv,54
+KF14662,27/09/26,Buy,F1222,Gowramma Gowda,9387234481,Bangarpet,Saaho,Medium,300,Kg,256.7,5134,Mulbagal point,2026-10-09,,5,,2026-09-27,2026-09-10,KFA_trades_2026_09.csv,17
+KF14625,30-Sep-26,Buy,F1125,Gowramma Gowda,9115932441,Shidlaghatta,NATI,A,80,Crates,357.95,28636,Kolar yard,27-Sep-26,,8 pct,,2026-09-30,2026-09-27,KFA_trades_2026_09.csv,3
+KF14397,05-09-2026,PUR,,Muniyappa K,9775884743,Sugatur,1057,1st,3,Qtl,341.55,6831,Kolar yard,2026-09-08,,,,2026-09-05,2026-08-09,KFA_trades_2026_09.csv,27
+KF14932,04-09-2026,Sale,M01,FreshCart (modern trade),,,Local,A,480,Crates,2250,162115,KOLAR,2026-09-06,rejected 2 crates,2,KA-07-XXXX,2026-09-04,2026-06-09,KFA_trades_2026_09.csv,87
+KF14582,20-Sep-26,PUR,F1016,Gowramma M,9247566427,Bangarpet,Nati,Sauce,450,Kg,10.18,45830,Kolar yard,2026-10-02,rain,8 pct,,2026-09-20,2026-02-10,KFA_trades_2026_09.csv,222
+KF14543,2026-09-12,Buy,F1107,Gowramma Reddy,9751199037,Malur,Nati,C,60,Crates,147.09,8825,Srinivaspur point,20/09/26,,5%,,2026-12-09,2026-09-20,KFA_trades_2026_09.csv,80
+KF14580,08-09-2026,Purchase,F1181,Ramesh K,9935338370,Shidlaghatta,Arka Rakshak,A,80,Crates,336.88,26950,,2026-09-08,cracked,,,2026-09-08,2026-08-09,KFA_trades_2026_09.csv,30
+KF15113,16-Oct-26,PUR,F1004,Krishnappa Shetty,,Srinivaspur,Hybrid,C,60,Crates,116.38,6983,Kolar yard,13-10-2026,rejected 2 crates,,,2026-10-16,2026-10-13,KFA_trades_2026_10.csv,3
+KF15587,2026-10-11,SALE,K01,Delhi Azadpur - Malik & Co,,,Saaho,Medium,240,Crates,16.0,57598,Kolar,19-Oct-26,sorted at yard,2,KA07XXXX,2026-11-10,2026-10-19,KFA_trades_2026_10.csv,22
+KF15500,2026-10-12,Buy,,Manjunath Kumar,9905255861,Mulbagal,Arka Rakshak,Second,100,Crates,222.55,22255,Kolar yard,15-10-2026,,10,,2026-12-10,2026-10-15,KFA_trades_2026_10.csv,56
+KF15550,2026-10-12,SALE,,Sri Balaji Trader,,,Arka Rakshak,B,24000,Kg,1560,374741,KOLAR,13-10-2026,rain,10,,2026-12-10,2026-10-13,KFA_trades_2026_10.csv,58
+KF15538,28-Oct-26,SALE,M01,Kolar APMC - Sri Balaji Traders,,,1057,A,160,Crates,19.54,46884,Kolar,25-10-2026,,0,KA07XXXX,2026-10-28,2026-10-25,KFA_trades_2026_10.csv,3
+KF15213,04/10/26,Buy,F1082,Chikkanna M,9370297384,Mulbagal,Hybrid,First,40,Crates,19.12,11472,Srinivaspur point,2026-10-09,,,,2026-10-04,2026-09-10,KFA_trades_2026_10.csv,24
+KF15516,01-10-2026,Sale,K01,Chennai Koyambedu agent,,,Arka Rakshak,A,160,Crates,18.36,44056,Chintamani,2026-10-06,,,,2026-10-01,2026-06-10,KFA_trades_2026_10.csv,113
+KF15187,24-10-2026,Buy,F1090,Lakshmamma Reddy,,Kolar Rural,NATI,3rd,900,Kg,107.02,6421,Mulbagal point,2026-11-01,cracked,10,,2026-10-24,2026-01-11,KFA_trades_2026_10.csv,286
+KF15360,07-10-2026,PUR,F1222,Gowramma Gowda,9387234481,Bangarpet,Hy,B,1500,Kg,15.08,22614,,2026-10-07,sorted at yard,8 pct,,2026-10-07,2026-07-10,KFA_trades_2026_10.csv,89
+KF15604,04-10-2026,Dispatch,K01,Chennai Koyambedu agent,,,Nati,Second,7200,Kg,238.38,114425,Kolar APMC,2026-10-04,,10,KA-07-XXXX,2026-10-04,2026-04-10,KFA_trades_2026_10.csv,177
+KF15363,03-10-2026,Buy,F1106,Anjinappa Kumar,9675165069,Mulbagal,HYBRID,A,150,Crates,243.6,36539,Mulbagal point,2026-10-05,,10,,2026-10-03,2026-05-10,KFA_trades_2026_10.csv,146
+KF15039,29-Oct-26,PUR,F1272,Narayanaswamy Swamy,9275376415,Narasapura,Arka Rakshak,C,10,Crates,104.84,1048,Srinivaspur point,2026-11-06,,2,,2026-10-29,2026-06-11,KFA_trades_2026_10.csv,140
+KF15491,2026-10-12,PUR,F1180,Ramesh Swamy,,Mulbagal,Desi,A,2250,Kg,291.0,43650,Srinivaspur point,17-10-2026,,5,,2026-12-10,2026-10-17,KFA_trades_2026_10.csv,54
+KF15102,05-10-2026,PUR,F1163,Krishnappa Reddy,9358073419,Mulbagal,HYBRID,3rd,10,Crates,6.92,1039,Kolar yard,2026-10-08,,2,,2026-10-05,2026-08-10,KFA_trades_2026_10.csv,56
+KF15332,2026-10-12,Buy,F1141,Venkatesh Shetty,9673822432,Chintamani,Desi,2nd,1200,Kg,204.3,16344,Kolar yard,20/10/26,cracked,5,,2026-12-10,2026-10-20,KFA_trades_2026_10.csv,51
+KF15098,02-10-2026,PUR,F1069,Srinivas Reddy,9948702029,Narasapura,Hy,Medium,30,Crates,203.96,6119,Srinivaspur point,2026-10-03,,10,,2026-10-02,2026-03-10,KFA_trades_2026_10.csv,206
+KF15323,19-10-2026,PUR,F1407,Gowramma Shetty,9746039636,Kolar Rural,Hy,3rd,100,Crates,107.4,10740,Mulbagal point,2026-10-16,,,,2026-10-19,2026-10-16,KFA_trades_2026_10.csv,3
+KF15568,05-10-2026,SALE,D01,Sauce factory Hosur,,,NATI,First,7200,Kg,257.85,123766,Azadpur,2026-10-07,,2,KA-07-XXXX,2026-10-05,2026-07-10,KFA_trades_2026_10.csv,87
+KF15558,30-10-2026,SALE,K01,Delhi Azadpur - Malik & Co,,,Desi,A,240,Qtl,281.03,449643,Chintamani,2026-11-02,,5,,2026-10-30,2026-02-11,KFA_trades_2026_10.csv,261
+KF15284,07-10-2026,Buy,F1193,Muniyappa Shetty,9503405301,Kolar Rural,Saaho,A,80,Crates,17.06,20473,Srinivaspur point,2026-10-07,rain,,,2026-10-07,2026-07-10,KFA_trades_2026_10.csv,89
+KF15334,08-10-2026,PUR,F1081,Ramesh Reddy,9473520145,Shidlaghatta,Local,3rd,100,Crates,7.92,11878,Mulbagal point,2026-10-08,cracked,5,,2026-10-08,2026-08-10,KFA_trades_2026_10.csv,59
+KF15547,20/10/26,SALE,C01,Hyderabad Bowenpally agent,,,HYBRID,First,4800,Kg,308.33,98665,Direct-MT,17-10-2026,sorted at yard,2,,2026-10-20,2026-10-17,KFA_trades_2026_10.csv,3
+KF15490,06/10/26,Buy,F1073,Ramappa Naidu,9992664135,Vemgal,NATI,Export,1500,Kg,17.29,25928,Srinivaspur point,2026-10-07,rain,5,,2026-10-06,2026-07-10,KFA_trades_2026_10.csv,88
+KF15090,21-10-2026,PUR,F1222,Gowramma Gowda,9387234481,Bangarpet,Nati,First,150,Crates,18.63,41915,Mulbagal point,2026-11-02,,,,2026-10-21,2026-02-11,KFA_trades_2026_10.csv,252
+KF15442,4-Oct-26,Buy,F1283,Ramesh Gowda,,Chintamani,Desi,Gola,150,Crates,122.98,18447,,2026-10-09,crate deposit,,,2026-10-04,2026-09-10,KFA_trades_2026_10.csv,24
+KF15101,2026-10-11,Purchase,F1176,Lakshmamma K,,Bangarpet,Saaho,Sauce,1500,Kg,8.06,12096,,19-10-2026,,5,,2026-11-10,2026-10-19,KFA_trades_2026_10.csv,22
+KF15421,2026-10-31,Purchase,F1365,Srinivas Swamy,9282303427,Sugatur,Nati,3rd,20,Crates,111.71,2234,,28/10/26,,,,2026-10-31,2026-10-28,KFA_trades_2026_10.csv,3
+KF15527,25/10/26,SALE,K01,Hyderabad Bowenpally agent,,,Hybrid,C,160,Crates,113.61,18178,Azadpur,2026-11-02,crate deposit,8 pct,,2026-10-25,2026-02-11,KFA_trades_2026_10.csv,256
+KF15279,02-10-2026,Purchase,F1298,Chikkanna Kumar,9473147641,Bangarpet,NATI,Medium,60,Crates,211.44,12686,Kolar yard,2026-10-07,crate deposit,10,,2026-10-02,2026-07-10,KFA_trades_2026_10.csv,84
+KF15471,2026-10-12,PUR,F1393,Manjunath Shetty,9944530794,Bangarpet,NATI,3rd,12,Qtl,113.32,9065,Kolar yard,15-10-2026,,,,2026-12-10,2026-10-15,KFA_trades_2026_10.csv,56
+KF15231,6-Oct-26,PUR,F1175,Gowramma Naidu,,Bangarpet,Nati,Gola,30,Crates,8.15,3667,Mulbagal point,2026-10-09,,0,,2026-10-06,2026-09-10,KFA_trades_2026_10.csv,26
+KF15046,02/10/26,Buy,F1319,Shivanna K,,Malur,Local,3rd,40,Crates,115.82,4633,Kolar yard,2026-10-02,rain,10,,2026-10-02,2026-02-10,KFA_trades_2026_10.csv,234
+KF15263,06-10-2026,PUR,F1122,Chikkanna Naidu,9271386824,Mulbagal,Saaho,B,80,Crates,200.54,16043,Srinivaspur point,2026-10-09,crate deposit,2,,2026-10-06,2026-09-10,KFA_trades_2026_10.csv,26
+KF15466,16-Oct-26,Purchase,F1302,Nagaraj Swamy,9984727469,Sugatur,NATI,3rd,150,Kg,720,1077,Srinivaspur point,2026-10-13,cracked,2,,2026-10-16,2026-10-13,KFA_trades_2026_10.csv,3
+KF15324,8-Oct-26,Purchase,F1002,Shivanna M,9917514571,Vemgal,HYBRID,Medium,100,Crates,14.67,22012,Srinivaspur point,2026-10-09,cracked,10,,2026-10-08,2026-09-10,KFA_trades_2026_10.csv,28
+KF15507,2026-10-12,PUR,,Srinivas K,9241241130,Vemgal,HYBRID,1st,200,Crates,249.25,54835,Mulbagal point,2026-10-17,,,,2026-12-10,2026-10-17,KFA_trades_2026_10.csv,54
+KF15439,4-Oct-26,PUR,F1194,Muniyappa Kumar,9343805980,Vemgal,1057,C,600,Kg,740,4464,,2026-10-04,rejected 2 crates,0,,2026-10-04,2026-04-10,KFA_trades_2026_10.csv,177
+KF15624,02-11-2026,Buy,F1008,Chikkanna Reddy,9324173519,Kolar Rural,Nati,A,450,Kg,199.36,5981,Srinivaspur point,2026-11-04,rejected 2 crates,8 pct,,2026-11-02,2026-04-11,KFA_trades_2026_11.csv,205
+KF15768,05/11/26,Purchase,F1389,Ramesh K,9808133455,Sugatur,NATI,1st,40,Crates,207.18,8287,Srinivaspur point,02-11-2026,crate deposit,10,,2026-11-05,2026-11-02,KFA_trades_2026_11.csv,3
+KF15970,22-Nov-26,Purchase,F1239,Ramappa Reddy,9497519707,Mulbagal,Arka Rakshak,Export,100,Crates,189.85,18985,,2026-11-19,,0,,2026-11-22,2026-11-19,KFA_trades_2026_11.csv,3
+KF16015,05-11-2026,Buy,F1352,Krishnappa Shetty,,Chintamani,NATI,Export,30,Crates,1200,5412,,2026-11-06,,,,2026-11-05,2026-06-11,KFA_trades_2026_11.csv,147
+KF15753,02-11-2026,PUR,F1118,Ramesh Reddy,,Kolar Rural,Hy,Sauce,1200,Kg,76.47,6118,Kolar yard,2026-11-03,sorted at yard,5,,2026-11-02,2026-03-11,KFA_trades_2026_11.csv,236
+KF15715,29-11-2026,PUR,F1325,Srinivas Reddy,9673303674,Vemgal,Hy,Export,600,Kg,201.63,8065,Srinivaspur point,2026-12-02,,8 pct,,2026-11-29,2026-02-12,KFA_trades_2026_11.csv,290
+KF15752,19-11-2026,Buy,F1228,Gowramma Naidu,9624731992,Chintamani,NATI,3rd,1200,Kg,530,6385,,2026-12-01,sorted at yard,5,,2026-11-19,2026-01-12,KFA_trades_2026_11.csv,311
+KF16026,01/11/26,Sale,M01,FreshCart (modern trade),,,NATI,Sauce,640,Crates,80.09,51256,Chintamani,2026-11-02,rain,5,KA-07-XXXX,2026-11-01,2026-02-11,KFA_trades_2026_11.csv,263
+KF16038,2026-11-19,SALE,M01,Hyderabad Bowenpally agent,,,Arka Rakshak,B,80,Crates,147.49,11799,Direct-MT,16-11-2026,,2,KA07XXXX,2026-11-19,2026-11-16,KFA_trades_2026_11.csv,3
+KF15869,2026-11-12,Buy,F1155,Ramesh Shetty,,Vemgal,1057,Second,40,Crates,157.49,6300,Kolar yard,14-11-2026,crate deposit,0,,2026-12-11,2026-11-14,KFA_trades_2026_11.csv,27
+KF15817,11-11-2026,Purchase,F1000,Ramesh Swamy,9739407260,Shidlaghatta,HYBRID,Export,300,Kg,204.09,4082,Kolar yard,08/11/26,rejected 2 crates,2,,2026-11-11,2026-11-08,KFA_trades_2026_11.csv,3
+KF16095,2026-11-28,SALE,H01,Chennai Koyambedu agent,,,Nati,C,12000,Kg,82.25,65796,Azadpur,2026-12-03,sorted at yard,,KA-07-XXXX,2026-11-28,2026-03-12,KFA_trades_2026_11.csv,261
+KF15729,06-11-2026,PUR,F1402,Muniyappa Reddy,9275503903,Mulbagal,NATI,Export,300,Kg,11.88,3565,Mulbagal point,2026-11-06,rain,10,,2026-11-06,2026-06-11,KFA_trades_2026_11.csv,148
+KF15905,2026-11-12,Purchase,F1088,Anjinappa Shetty,9141094974,Narasapura,Arka Rakshak,A,20,Crates,12.45,3736,Kolar yard,24/11/26,,8 pct,,2026-12-11,2026-11-24,KFA_trades_2026_11.csv,17
+KF15916,06-11-2026,Purchase,F1325,Srinivas Reddy,9673303674,Vemgal,Arka Rakshak,Medium,30,Crates,158.03,4741,,2026-11-06,cracked,0,,2026-11-06,2026-06-11,KFA_trades_2026_11.csv,148
+KF16110,13-Nov-26,SALE,S01,FreshCart (modern trade),,,Hy,Medium,640,Crates,11.39,109336,KOLAR,10-11-2026,,2,KA-07-XXXX,2026-11-13,2026-11-10,KFA_trades_2026_11.csv,3
+KF15812,2026-11-30,Buy,F1251,Lakshmamma Shetty,9661788472,Vemgal,Hy,Gola,10,Crates,77.35,773,Kolar yard,2026-12-03,,5%,,2026-11-30,2026-03-12,KFA_trades_2026_11.csv,263
+KF15865,2026-11-29,Purchase,F1350,Ramappa K,9880202006,Chintamani,Arka Rakshak,B,10,Crates,10.88,1633,Kolar yard,2026-12-01,crate deposit,2,,2026-11-29,2026-01-12,KFA_trades_2026_11.csv,321
+KF16029,23-11-2026,Sale,M01,FreshCart (modern trade),,,Local,First,4800,Kg,207.76,66482,Hosur,2026-12-05,cracked,5%,KA07XXXX,2026-11-23,2026-05-12,KFA_trades_2026_11.csv,195
+KF15667,07/11/26,PUR,F1259,Srinivas Swamy,9111458781,Vemgal,Nati,Second,20,Crates,10.48,3144,,2026-11-10,crate deposit,2,,2026-11-07,2026-10-11,KFA_trades_2026_11.csv,27
+KF15953,03/11/26,PUR,F1294,Srinivas K,9561693104,Vemgal,Saaho,First,200,Crates,199.74,39948,Kolar yard,2026-11-08,,,,2026-11-03,2026-08-11,KFA_trades_2026_11.csv,84
+KF15642,2026-11-12,Buy,F1266,Venkatesh Swamy,9490916793,Malur,Nati,Export,10,Crates,1180,1773,Srinivaspur point,24/11/26,,5,,2026-12-11,2026-11-24,KFA_trades_2026_11.csv,17
+KF15994,30-11-2026,Purchase,F1119,Lakshmamma Reddy,9392607824,Sugatur,NATI,Gola,2250,Kg,74.32,11147,Kolar yard,2026-11-27,,,,2026-11-30,2026-11-27,KFA_trades_2026_11.csv,3
+KF15956,05-11-2026,PUR,F1224,Srinivas Shetty,9413153497,Srinivaspur,Nati,Medium,3,Qtl,158.98,3180,Mulbagal point,2026-11-06,cracked,2,,2026-11-05,2026-06-11,KFA_trades_2026_11.csv,147
+KF16057,07/11/26,SALE,D01,FreshCart (modern trade),,,Desi,3rd,640,Crates,6.01,57703,Chintamani,2026-11-08,crate deposit,2,,2026-11-07,2026-08-11,KFA_trades_2026_11.csv,88
+KF15756,04-11-2026,PUR,F1350,Ramappa K,,Chintamani,Desi,2nd,200,Crates,9.53,28604,Srinivaspur point,2026-11-05,cracked,10,,2026-11-04,2026-05-11,KFA_trades_2026_11.csv,177
+KF15947,2026-11-22,PUR,F1092,Anjinappa Gowda,9638063884,Malur,Hy,Medium,30,Crates,144.84,4345,Mulbagal point,19-11-2026,sorted at yard,0,,2026-11-22,2026-11-19,KFA_trades_2026_11.csv,3
+KF16081,3-Nov-26,SALE,S01,Delhi Azadpur - Malik & Co,,,HYBRID,A,160,Crates,191.06,30569,Kolar APMC,2026-11-04,rejected 2 crates,2,KA-07-XXXX,2026-11-03,2026-04-11,KFA_trades_2026_11.csv,206
+KF15923,07-11-2026,Purchase,F1120,Ramappa Naidu,9926005097,Bangarpet,Saaho,2nd,900,Kg,153.21,9193,Srinivaspur point,2026-11-07,crate deposit,5,,2026-11-07,2026-07-11,KFA_trades_2026_11.csv,119
+KF15973,17-11-2026,PUR,F1209,Narayanaswamy Swamy,9925461880,Shidlaghatta,NATI,3rd,3000,Kg,77.38,15476,,14-11-2026,rain,5%,,2026-11-17,2026-11-14,KFA_trades_2026_11.csv,3
+KF15672,2026-11-12,PUR,F1321,Chikkanna Reddy,,Mulbagal,Arka Rakshak,Export,150,Crates,206.85,31028,Srinivaspur point,12-11-2026,crate deposit,0,,2026-12-11,2026-11-12,KFA_trades_2026_11.csv,29
+KF15959,28-11-2026,Purchase,F1095,Chikkanna Kumar,,Vemgal,Desi,3rd,10,Crates,84.96,850,,2026-12-03,rain,5%,,2026-11-28,2026-03-12,KFA_trades_2026_11.csv,261
+KF15759,2026-11-12,Buy,F1216,Venkatesh Shetty,9574888776,Bangarpet,Desi,3rd,20,Crates,85.81,1716,,2026-11-13,cracked,,,2026-12-11,2026-11-13,KFA_trades_2026_11.csv,28
+KF16054,30-11-2026,SALE,D01,Chennai Koyambedu agent,,,Nati,Export,240,Crates,183.16,43959,Direct-MT,2026-12-03,rejected 2 crates,8 pct,KA07XXXX,2026-11-30,2026-03-12,KFA_trades_2026_11.csv,263
+KF15769,04/11/26,Purchase,F1116,Anjinappa Kumar,9950918859,Malur,Nati,3rd,20,Crates,73.02,1460,Mulbagal point,2026-11-04,rain,2,,2026-11-04,2026-04-11,KFA_trades_2026_11.csv,207
+KF15925,05-11-2026,Purchase,F1174,Shivanna Kumar,,Vemgal,HYBRID,Sauce,20,Crates,5.53,1660,,2026-11-05,rejected 2 crates,10,,2026-11-05,2026-05-11,KFA_trades_2026_11.csv,178
+KF15738,04/11/26,PUR,F1376,Ramappa Shetty,9803552292,Narasapura,NATI,Second,150,Kg,134.78,1348,Mulbagal point,2026-11-05,rejected 2 crates,,,2026-11-04,2026-05-11,KFA_trades_2026_11.csv,177

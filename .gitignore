@@ -1,33 +1,14 @@
-Raw data and client datasets
-
+# Client-provided data - DO NOT PUSH
 data/raw/
-data/raw/.csv
-data/.duckdb
-data/*.duckdb.wal
-*.csv
-*.zip
-*.parquet
 
-Virtual environment
+# macOS files
+.DS_Store
 
+# Python virtual environments
 venv/
 .venv/
 
-Logs
+# Python cache
+__pycache__/
+*.pyc
 
-*.log
-
-Environment variables
-
-.env
-
-Python / OS defaults
-
-pycache/
-*.py[cod]
-.DS_Store
-
-Private mappings and pytest cache
-
-data/private/
-.pytest_cache/
