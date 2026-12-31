@@ -39,7 +39,7 @@ def load_terms(raw_dir: Path) -> tuple[set[str], set[str]]:
                     m = clean_mobile(r.get("MOBILE"))
                     if m:
                         mobiles.add(m)
-                elif kind in ("sale", "dispatch") and name:
+                elif kind == "sale" and name:
                     buyer_names.add(name)
     return farmer_names - buyer_names, mobiles
 
