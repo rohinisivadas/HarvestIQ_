@@ -14,7 +14,8 @@ from __future__ import annotations
 import re
 
 PURCHASE_TYPES = {"purchase", "pur", "buy"}
-SALE_TYPES = {"sale", "dispatch"}
+SALE_TYPES = {"sale"}
+DISPATCH_TYPES = {"dispatch"}   # stock movement, not a second sale (design v1.4, D17)
 UNIDENTIFIED = "F-UNKNOWN"
 
 SRC_CLIENT = "client_code"
@@ -28,6 +29,8 @@ def classify_type(raw: str | None) -> str:
         return "purchase"
     if t in SALE_TYPES:
         return "sale"
+    if t in DISPATCH_TYPES:
+        return "dispatch"
     return "unknown"
 
 

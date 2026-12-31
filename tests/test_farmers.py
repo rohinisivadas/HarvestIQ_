@@ -7,7 +7,8 @@ def row(t, code, mob):
 
 def test_type_variants():
     assert {classify_type(x) for x in ["Purchase", "PUR", "Buy"]} == {"purchase"}
-    assert {classify_type(x) for x in ["Sale", "SALE", "Dispatch"]} == {"sale"}
+    assert {classify_type(x) for x in ["Sale", "SALE"]} == {"sale"}
+    assert classify_type("Dispatch") == "dispatch"
     assert classify_type("Return") == "unknown"
 
 
